@@ -48,7 +48,13 @@ body {
   color: var(--text-primary);
   font-family: var(--font-sans);
   overflow-x: clip;
+  -webkit-tap-highlight-color: transparent;
   transition: background-color 220ms ease, color 220ms ease;
+}
+
+button,
+a {
+  touch-action: manipulation;
 }
 
 /* Subtle editorial paper/digital grain */
@@ -69,9 +75,15 @@ body {
   background-size: 28px 28px;
 }
 
-/* Neo-brutalist hard shadow tokens */
+/* Neo-brutalist hard shadow tokens (compact on narrow mobile, full on tablet/desktop) */
 .brutal-shadow {
-  box-shadow: 5px 5px 0px 0px var(--shadow-color);
+  box-shadow: 3px 3px 0px 0px var(--shadow-color);
+}
+
+@media (min-width: 640px) {
+  .brutal-shadow {
+    box-shadow: 5px 5px 0px 0px var(--shadow-color);
+  }
 }
 
 .brutal-shadow-sm {

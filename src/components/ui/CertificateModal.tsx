@@ -49,7 +49,7 @@ export function CertificateModal({ certificate, onClose }: CertificateModalProps
           exit={{ opacity: 0 }}
           transition={{ duration: 0.2 }}
           onClick={onClose}
-          className="fixed inset-0 z-50 flex items-center justify-center bg-black/75 p-4 backdrop-blur-xs sm:p-6"
+          className="fixed inset-0 z-50 flex items-center justify-center bg-black/75 p-3 backdrop-blur-xs sm:p-6"
         >
           <motion.div
             initial={{ opacity: 0, y: 20, scale: 0.98 }}
@@ -57,7 +57,7 @@ export function CertificateModal({ certificate, onClose }: CertificateModalProps
             exit={{ opacity: 0, y: 12, scale: 0.98 }}
             transition={{ duration: 0.24, ease: [0.22, 1, 0.36, 1] }}
             onClick={(e) => e.stopPropagation()}
-            className="relative max-h-[92vh] w-full max-w-4xl overflow-y-auto border-2 border-[var(--border)] bg-[var(--surface)] text-[var(--text-primary)] brutal-shadow"
+            className="relative max-h-[90dvh] w-full max-w-4xl overflow-y-auto border-2 border-[var(--border)] bg-[var(--surface)] text-[var(--text-primary)] brutal-shadow"
           >
             {/* Header */}
             <div className="sticky top-0 z-20 flex items-center justify-between gap-4 border-b-2 border-[var(--border)] bg-[var(--accent)] px-5 py-4 text-[#101010]">

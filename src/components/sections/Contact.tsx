@@ -107,7 +107,7 @@ export function Contact() {
                   className="mt-2 inline-flex items-center gap-2 font-display text-lg font-bold text-[var(--text-primary)] underline-offset-4 hover:underline sm:text-xl break-all"
                 >
                   <Mail className="h-4 w-4 shrink-0" aria-hidden="true" />
-                  <span>{profileData.email}</span>
+                  <span className="break-all">{profileData.email}</span>
                 </a>
               </div>
 
