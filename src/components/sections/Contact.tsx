@@ -50,7 +50,7 @@ export function Contact() {
 
         <div className="grid gap-10 lg:grid-cols-12 lg:items-stretch">
           {/* Left Editorial Statement & Primary Actions */}
-          <Reveal className="flex flex-col justify-between border-2 border-[var(--border)] bg-[var(--accent)] p-6 text-[#101010] brutal-shadow sm:p-10 lg:col-span-7">
+          <Reveal className="flex flex-col justify-between border-2 border-[var(--border)] bg-[var(--accent)] p-6 text-[var(--accent-ink)] brutal-shadow sm:p-10 lg:col-span-7">
             <div>
               <p className="font-display text-2xl font-bold leading-snug sm:text-3xl">
                 {t.contact.supportingText}
@@ -70,7 +70,7 @@ export function Contact() {
                   type="button"
                   onClick={handleCopyEmail}
                   aria-live="polite"
-                  className="inline-flex items-center gap-2.5 border-2 border-[#101010] bg-[#FFFFFF] px-5 py-3 font-display text-sm font-bold uppercase tracking-wider text-[#101010] brutal-shadow brutal-interactive hover:bg-[#F3F0E8] cursor-pointer"
+                  className="inline-flex items-center gap-2.5 border-2 border-[var(--border)] bg-[#FFFFFF] px-5 py-3 font-display text-sm font-bold uppercase tracking-wider text-[#151817] brutal-shadow brutal-interactive hover:bg-[#F3F4F2] cursor-pointer"
                 >
                   {copied ? (
                     <>
@@ -87,8 +87,8 @@ export function Contact() {
               </div>
             </div>
 
-            <div className="mt-10 border-t-2 border-[#101010] pt-5">
-              <p className="font-mono text-xs font-bold uppercase tracking-wider text-[#101010]/85">
+            <div className="mt-10 border-t-2 border-[var(--border)] pt-5">
+              <p className="font-mono text-xs font-bold uppercase tracking-wider text-[var(--accent-ink)]/85">
                 {t.contact.closingStatement}
               </p>
             </div>
@@ -136,7 +136,7 @@ export function Contact() {
                     href={profileData.linktreeUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="flex items-center justify-between border-2 border-[var(--border)] bg-[var(--accent)] px-4 py-3 font-mono text-xs font-bold uppercase tracking-wider text-[#101010] brutal-shadow-sm brutal-interactive"
+                    className="flex items-center justify-between border-2 border-[var(--border)] bg-[var(--accent)] px-4 py-3 font-mono text-xs font-bold uppercase tracking-wider text-[var(--accent-ink)] brutal-shadow-sm brutal-interactive"
                   >
                     <span>Linktree — {t.contact.linktreeCta}</span>
                     <ExternalLink className="h-4 w-4" aria-hidden="true" />
@@ -146,7 +146,7 @@ export function Contact() {
                     href={profileData.githubUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="flex items-center justify-between border-2 border-[var(--border)] bg-[var(--bg)] px-4 py-3 font-mono text-xs font-bold uppercase tracking-wider text-[var(--text-primary)] brutal-shadow-sm brutal-interactive hover:bg-[var(--accent)] hover:text-[#101010]"
+                    className="flex items-center justify-between border-2 border-[var(--border)] bg-[var(--bg)] px-4 py-3 font-mono text-xs font-bold uppercase tracking-wider text-[var(--text-primary)] brutal-shadow-sm brutal-interactive hover:bg-[var(--accent)] hover:text-[var(--accent-ink)]"
                   >
                     <span>GitHub — @{profileData.githubHandle}</span>
                     <ExternalLink className="h-4 w-4 shrink-0" aria-hidden="true" />

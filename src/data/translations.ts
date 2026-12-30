@@ -176,7 +176,7 @@ export const translations: Record<Language, TranslationDictionary> = {
     },
     hero: {
       eyebrow: "PORTOFOLIO PERSONAL // EDISI 2026",
-      headlineLines: ["MEMBANGUN IDE.", "MEMIMPIN ORANG.", "MENCIPTAKAN DAMPAK."],
+      headlineLines: ["Halo, aku", "Ziyad.", "Silakan duduk dulu."],
       supportingText:
         "Saya tertarik menghubungkan manusia, gagasan, dan teknologi untuk menciptakan dampak yang bermakna. Dengan fondasi di rekayasa perangkat lunak serta pengalaman memimpin organisasi, saya senang mengeksplorasi bagaimana pemikiran strategis dan kolaborasi dapat mengubah ide menjadi nilai nyata.",
       primaryCta: "Jelajahi Karya",
@@ -195,7 +195,7 @@ export const translations: Record<Language, TranslationDictionary> = {
     about: {
       sectionNumber: "01",
       eyebrow: "TENTANG SAYA",
-      headline: "LEBIH DARI SEKADAR ORANG TEKNIS.",
+      headline: "Lebih dari sekadar orang teknis.",
       paragraphs: [
         "Saya percaya kemajuan yang bermakna terjadi ketika manusia, ide, dan teknologi bergerak bersama secara selaras.",
         "Latar belakang saya di bidang Rekayasa Perangkat Lunak melatih cara berpikir yang sistematis dalam memecahkan masalah. Di sisi lain, pengalaman memimpin di berbagai organisasi membentuk pemahaman saya tentang dinamika manusia, kolaborasi, tanggung jawab, dan eksekusi.",
@@ -210,7 +210,7 @@ export const translations: Record<Language, TranslationDictionary> = {
     experience: {
       sectionNumber: "02",
       eyebrow: "PENGALAMAN & KEPEMIMPINAN",
-      headline: "TEMPAT IDE BERTEMU EKSEKUSI.",
+      headline: "Tempat ide bertemu eksekusi.",
       intro:
         "Perjalanan keterlibatan organisasi, manajemen tim, pengembangan bisnis, dan tanggung jawab eksekusi lintas program.",
       majorTitle: "Peran Kepemimpinan Utama",
@@ -227,7 +227,7 @@ export const translations: Record<Language, TranslationDictionary> = {
     projects: {
       sectionNumber: "03",
       eyebrow: "PROYEK & EKSPLORASI",
-      headline: "IDE YANG DIWUJUDKAN MENJADI NYATA.",
+      headline: "Ide yang diwujudkan menjadi nyata.",
       intro:
         "Kumpulan karya rekayasa backend, aplikasi web, inovasi produk, analisis perangkat lunak, hingga riset interaksi yang mencerminkan cara berpikir terstruktur.",
       countSuffix: "proyek ditampilkan",
@@ -252,7 +252,7 @@ export const translations: Record<Language, TranslationDictionary> = {
     skills: {
       sectionNumber: "04",
       eyebrow: "KAPABILITAS MULTIDISIPLIN",
-      headline: "APA YANG SAYA BAWA KE MEJA.",
+      headline: "Apa yang saya bawa ke meja.",
       intro:
         "Kombinasi kepemimpinan, kepekaan bisnis, fondasi rekayasa perangkat lunak, dan pola pikir analitis untuk menjembatani visi serta implementasi.",
       lensAll: "Semua Domain",
@@ -261,7 +261,7 @@ export const translations: Record<Language, TranslationDictionary> = {
     achievements: {
       sectionNumber: "05",
       eyebrow: "PENCAPAIAN & DOKUMENTASI",
-      headline: "PENCAPAIAN YANG BERMAKNA.",
+      headline: "Pencapaian yang bermakna.",
       intro:
         "Rekam jejak pencapaian kepemimpinan organisasi, kompetisi internasional, arsip sertifikat resmi, serta dokumentasi lapangan dan liputan kegiatan.",
       viewCertificatePlaceholder: "Lihat Placeholder Bukti / Sertifikat",
@@ -292,7 +292,7 @@ export const translations: Record<Language, TranslationDictionary> = {
     gallery: {
       sectionNumber: "06",
       eyebrow: "GALERI DOKUMENTASI",
-      headline: "REKAM VISUAL PERJALANAN.",
+      headline: "Rekam visual perjalanan.",
       intro:
         "Seluruh dokumentasi kegiatan kepemimpinan, kewirausahaan (Starling HMTC, Lapola HMTC & BEM FTEIC), tim, potret kampus, hingga video momen acara. Klik panah untuk menggeser slide atau perbesar album.",
       slideHint: "Geser slide",
@@ -300,7 +300,7 @@ export const translations: Record<Language, TranslationDictionary> = {
     contact: {
       sectionNumber: "07",
       eyebrow: "KONTAK & KOLABORASI",
-      headline: "MARI CIPTAKAN SESUATU YANG BERMAKNA.",
+      headline: "Mari ciptakan sesuatu yang bermakna.",
       supportingText:
         "Baik untuk kolaborasi, peluang profesional, maupun sekadar berdiskusi tentang kepemimpinan, bisnis, dan teknologi, saya akan senang terhubung.",
       emailCta: "Kirim Email",
@@ -343,7 +343,7 @@ export const translations: Record<Language, TranslationDictionary> = {
     },
     hero: {
       eyebrow: "PERSONAL PORTFOLIO // ED. 2026",
-      headlineLines: ["BUILDING IDEAS.", "LEADING PEOPLE.", "CREATING IMPACT."],
+      headlineLines: ["Hi, I\'m", "Ziyad.", "Take a seat."],
       supportingText:
         "I am interested in connecting people, ideas, and technology to create meaningful impact. With a foundation in software engineering and experience in organizational leadership, I enjoy exploring how strategic thinking and collaboration can turn ideas into something valuable.",
       primaryCta: "Explore My Work",
@@ -362,7 +362,7 @@ export const translations: Record<Language, TranslationDictionary> = {
     about: {
       sectionNumber: "01",
       eyebrow: "ABOUT ME",
-      headline: "MORE THAN JUST A TECH PERSON.",
+      headline: "More than just a tech person.",
       paragraphs: [
         "I believe meaningful progress happens when people, ideas, and technology work together.",
         "My background in Software Engineering has taught me to approach problems systematically. Meanwhile, my experiences in organizational leadership have shaped how I understand people, collaboration, responsibility, and execution.",
@@ -377,7 +377,7 @@ export const translations: Record<Language, TranslationDictionary> = {
     experience: {
       sectionNumber: "02",
       eyebrow: "EXPERIENCE & LEADERSHIP",
-      headline: "WHERE IDEAS MEET EXECUTION.",
+      headline: "Where ideas meet execution.",
       intro:
         "A record of organizational leadership, team coordination, business development, and cross-program execution.",
       majorTitle: "Major Leadership Roles",
@@ -394,7 +394,7 @@ export const translations: Record<Language, TranslationDictionary> = {
     projects: {
       sectionNumber: "03",
       eyebrow: "PROJECTS & EXPLORATIONS",
-      headline: "IDEAS TURNED INTO REALITY.",
+      headline: "Ideas turned into reality.",
       intro:
         "Selected work across backend architecture, web applications, product innovation proposals, software analysis, and interaction concepts.",
       countSuffix: "projects shown",
@@ -419,7 +419,7 @@ export const translations: Record<Language, TranslationDictionary> = {
     skills: {
       sectionNumber: "04",
       eyebrow: "MULTIDISCIPLINARY CAPABILITIES",
-      headline: "WHAT I BRING TO THE TABLE.",
+      headline: "What I bring to the table.",
       intro:
         "An integrated blend of leadership, business awareness, software engineering foundations, and analytical thinking.",
       lensAll: "All Domains",
@@ -428,7 +428,7 @@ export const translations: Record<Language, TranslationDictionary> = {
     achievements: {
       sectionNumber: "05",
       eyebrow: "MILESTONES & DOCUMENTATION",
-      headline: "MILESTONES THAT MATTER.",
+      headline: "Milestones that matter.",
       intro:
         "Recognitions across organizational leadership and international competition, alongside verified certificates and activity documentation.",
       viewCertificatePlaceholder: "View Certificate / Evidence Placeholder",
@@ -459,7 +459,7 @@ export const translations: Record<Language, TranslationDictionary> = {
     gallery: {
       sectionNumber: "06",
       eyebrow: "DOCUMENTATION GALLERY",
-      headline: "VISUAL RECORD OF THE JOURNEY.",
+      headline: "Visual record of the journey.",
       intro:
         "Complete documentation across leadership, entrepreneurship (Starling HMTC, Lapola HMTC & BEM FTEIC), team gatherings, campus portraits, and event highlight videos. Use the slide arrows or open the full album modal.",
       slideHint: "Slide view",
@@ -467,7 +467,7 @@ export const translations: Record<Language, TranslationDictionary> = {
     contact: {
       sectionNumber: "07",
       eyebrow: "CONTACT & COLLABORATION",
-      headline: "LET'S MAKE SOMETHING MEANINGFUL.",
+      headline: "Let's make something meaningful.",
       supportingText:
         "Whether it is a collaboration, an opportunity, or simply a conversation, I would be glad to connect.",
       emailCta: "Send Email",

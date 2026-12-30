@@ -24,7 +24,7 @@ export function Footer() {
           {/* Left Identity */}
           <div className="md:col-span-6">
             <div className="flex items-center gap-3">
-              <span className="inline-flex h-11 w-11 items-center justify-center border-2 border-[var(--border)] bg-[var(--accent)] font-display text-base font-bold text-[#101010] brutal-shadow-sm">
+              <span className="inline-flex h-11 w-11 items-center justify-center border-2 border-[var(--border)] bg-[var(--accent)] font-display text-base font-bold text-[var(--accent-ink)] brutal-shadow-sm">
                 {profileData.monogram}
               </span>
               <div>
@@ -64,7 +64,7 @@ export function Footer() {
           <div className="flex md:col-span-2 md:justify-end">
             <a
               href="#hero"
-              className="inline-flex items-center gap-2 border-2 border-[var(--border)] bg-[var(--accent)] px-4 py-2.5 font-mono text-xs font-bold uppercase tracking-wider text-[#101010] brutal-shadow-sm brutal-interactive"
+              className="inline-flex items-center gap-2 border-2 border-[var(--border)] bg-[var(--accent)] px-4 py-2.5 font-mono text-xs font-bold uppercase tracking-wider text-[var(--accent-ink)] brutal-shadow-sm brutal-interactive"
             >
               <span>{t.footer.backToTop}</span>
               <ArrowUp className="h-3.5 w-3.5" aria-hidden="true" />

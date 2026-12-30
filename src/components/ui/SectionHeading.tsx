@@ -22,7 +22,7 @@ export function SectionHeading({
     <Reveal className={`mb-12 md:mb-16 ${className}`}>
       <div className="flex flex-col gap-5 border-b-2 border-[var(--border)] pb-8">
         <div className="flex flex-wrap items-center justify-between gap-4">
-          <span className="inline-flex items-center gap-2 border-2 border-[var(--border)] bg-[var(--accent)] px-3 py-1 font-mono text-xs font-bold uppercase tracking-widest text-[#101010] brutal-shadow-sm">
+          <span className="inline-flex items-center gap-2 border-2 border-[var(--border)] bg-[var(--accent)] px-3 py-1 font-mono text-xs font-bold uppercase tracking-widest text-[var(--accent-ink)] brutal-shadow-sm">
             <span aria-hidden="true">{"//"}</span>
             {eyebrow}
           </span>

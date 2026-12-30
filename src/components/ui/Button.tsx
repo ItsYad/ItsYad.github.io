@@ -22,11 +22,11 @@ type NativeButtonProps = BaseProps &
 
 const variantClasses: Record<ButtonVariant, string> = {
   primary:
-    "bg-[var(--accent)] text-[#101010] border-2 border-[var(--border)] brutal-shadow brutal-interactive hover:bg-[#d2f882]",
+    "bg-[var(--accent)] text-[var(--accent-ink)] border-2 border-[var(--border)] brutal-shadow brutal-interactive hover:bg-[var(--accent)]",
   secondary:
     "bg-[var(--surface)] text-[var(--text-primary)] border-2 border-[var(--border)] brutal-shadow brutal-interactive hover:bg-[var(--surface-muted)]",
   outline:
-    "bg-transparent text-[var(--text-primary)] border-2 border-[var(--border)] brutal-interactive hover:bg-[var(--accent)] hover:text-[#101010]",
+    "bg-transparent text-[var(--text-primary)] border-2 border-[var(--border)] brutal-interactive hover:bg-[var(--accent)] hover:text-[var(--accent-ink)]",
 };
 
 export function Button({

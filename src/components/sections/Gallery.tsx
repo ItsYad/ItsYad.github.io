@@ -78,7 +78,7 @@ function GalleryAlbumCard({
               </button>
             )}
 
-            <span className="pointer-events-none absolute bottom-2.5 right-2.5 inline-flex items-center gap-1 border-2 border-[var(--border)] bg-[var(--accent)] px-2 py-0.5 font-mono text-[10px] font-bold uppercase text-[#101010]">
+            <span className="pointer-events-none absolute bottom-2.5 right-2.5 inline-flex items-center gap-1 border-2 border-[var(--border)] bg-[var(--accent)] px-2 py-0.5 font-mono text-[10px] font-bold uppercase text-[var(--accent-ink)]">
               {activeSlide?.type === "video" ? (
                 <Film className="h-3 w-3" aria-hidden="true" />
               ) : (
@@ -103,7 +103,7 @@ function GalleryAlbumCard({
                     setSlideIdx((prev) => (prev - 1 + slides.length) % slides.length)
                   }
                   aria-label="Previous slide"
-                  className="inline-flex h-7 w-7 items-center justify-center border border-[var(--border)] bg-[var(--surface)] text-[var(--text-primary)] hover:bg-[var(--accent)] hover:text-[#101010] cursor-pointer"
+                  className="inline-flex h-7 w-7 items-center justify-center border border-[var(--border)] bg-[var(--surface)] text-[var(--text-primary)] hover:bg-[var(--accent)] hover:text-[var(--accent-ink)] cursor-pointer"
                 >
                   <ChevronLeft className="h-3.5 w-3.5" aria-hidden="true" />
                 </button>
@@ -111,7 +111,7 @@ function GalleryAlbumCard({
                   type="button"
                   onClick={() => setSlideIdx((prev) => (prev + 1) % slides.length)}
                   aria-label="Next slide"
-                  className="inline-flex h-7 w-7 items-center justify-center border border-[var(--border)] bg-[var(--surface)] text-[var(--text-primary)] hover:bg-[var(--accent)] hover:text-[#101010] cursor-pointer"
+                  className="inline-flex h-7 w-7 items-center justify-center border border-[var(--border)] bg-[var(--surface)] text-[var(--text-primary)] hover:bg-[var(--accent)] hover:text-[var(--accent-ink)] cursor-pointer"
                 >
                   <ChevronRight className="h-3.5 w-3.5" aria-hidden="true" />
                 </button>
@@ -137,7 +137,7 @@ function GalleryAlbumCard({
         <button
           type="button"
           onClick={() => onOpenModal(doc)}
-          className="inline-flex w-full items-center justify-center gap-2 border-2 border-[var(--border)] bg-[var(--accent)] px-3.5 py-2 font-mono text-xs font-bold uppercase tracking-wider text-[#101010] brutal-interactive cursor-pointer"
+          className="inline-flex w-full items-center justify-center gap-2 border-2 border-[var(--border)] bg-[var(--accent)] px-3.5 py-2 font-mono text-xs font-bold uppercase tracking-wider text-[var(--accent-ink)] brutal-interactive cursor-pointer"
         >
           <Images className="h-3.5 w-3.5" aria-hidden="true" />
           <span>
@@ -192,7 +192,7 @@ export function Gallery() {
                   aria-pressed={isActive}
                   className={`border-2 border-[var(--border)] px-3.5 py-2 font-mono text-xs font-bold uppercase tracking-wider transition-colors cursor-pointer ${
                     isActive
-                      ? "bg-[var(--accent)] text-[#101010] brutal-shadow-sm"
+                      ? "bg-[var(--accent)] text-[var(--accent-ink)] brutal-shadow-sm"
                       : "bg-[var(--surface)] text-[var(--text-primary)] hover:bg-[var(--bg)]"
                   }`}
                 >
@@ -208,7 +208,7 @@ export function Gallery() {
         </Reveal>
 
         {/* Gallery Grid */}
-        <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+        <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
           <AnimatePresence mode="popLayout">
             {filteredDocs.map((doc) => (
               <GalleryAlbumCard

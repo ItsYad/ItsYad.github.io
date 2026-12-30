@@ -1,5 +1,7 @@
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
+import { Intro } from "@/components/sections/Intro";
+import { Story } from "@/components/sections/Story";
 import { Hero } from "@/components/sections/Hero";
 import { Marquee } from "@/components/sections/Marquee";
 import { About } from "@/components/sections/About";
@@ -15,7 +17,9 @@ export default function HomePage() {
     <div className="flex min-h-screen flex-col">
       <Navbar />
       <main id="main-content" className="flex-1">
+        <Intro />
         <Hero />
+        <Story />
         <Marquee />
         <About />
         <Experience />

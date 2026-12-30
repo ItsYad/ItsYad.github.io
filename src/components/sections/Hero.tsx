@@ -23,13 +23,13 @@ export function Hero() {
         className="pointer-events-none absolute inset-0 editorial-grid-bg opacity-45"
       />
 
-      <div className="relative mx-auto max-w-7xl px-4 pb-16 pt-10 sm:px-6 sm:pb-20 sm:pt-14 lg:px-8 lg:pb-24 lg:pt-16">
+      <div className="relative mx-auto max-w-7xl px-4 pb-12 pt-8 sm:px-6 sm:pb-16 sm:pt-10 lg:px-8 lg:pb-16 lg:pt-10">
         {/* Top Metadata Row */}
         <motion.div
-          initial={{ opacity: 0, y: 12 }}
+          initial={{ opacity: 0, y: 8 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.45, ease: [0.22, 1, 0.36, 1] }}
-          className="mb-8 flex flex-wrap items-center justify-between gap-3 border-b-2 border-[var(--border)] pb-4"
+          transition={{ duration: 0.35, ease: [0.22, 1, 0.36, 1] }}
+          className="mb-6 flex flex-wrap items-center justify-between gap-3 border-b-2 border-[var(--border)] pb-3.5"
         >
           <div className="flex flex-wrap items-center gap-3">
             <span className="inline-flex shrink-0 items-center whitespace-nowrap border-2 border-[var(--border)] bg-[var(--surface)] px-2.5 py-1 font-mono text-xs font-bold uppercase tracking-widest text-[var(--text-primary)]">
@@ -88,7 +88,7 @@ export function Hero() {
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.5, delay: 0.28, ease: [0.22, 1, 0.36, 1] }}
-                className="mt-2 inline-block border-2 border-[var(--border)] bg-[var(--accent)] px-3 py-1 text-[#101010] brutal-shadow sm:px-4"
+                className="mt-2 inline-block border-2 border-[var(--border)] bg-[var(--accent)] px-3 py-1 text-[var(--accent-ink)] brutal-shadow sm:px-4"
               >
                 {t.hero.headlineLines[2]}
               </motion.span>
@@ -96,20 +96,20 @@ export function Hero() {
 
             {/* Supporting Narrative */}
             <motion.p
-              initial={{ opacity: 0, y: 16 }}
+              initial={{ opacity: 0, y: 10 }}
               animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.5, delay: 0.35, ease: [0.22, 1, 0.36, 1] }}
-              className="mt-8 max-w-2xl border-l-4 border-[var(--border)] pl-5 text-base leading-relaxed text-[var(--text-secondary)] sm:text-lg"
+              transition={{ duration: 0.35, delay: 0.12, ease: [0.22, 1, 0.36, 1] }}
+              className="mt-6 max-w-2xl border-l-4 border-[var(--border)] pl-5 text-base leading-relaxed text-[var(--text-secondary)] sm:text-lg"
             >
               {t.hero.supportingText}
             </motion.p>
 
             {/* CTAs */}
             <motion.div
-              initial={{ opacity: 0, y: 16 }}
+              initial={{ opacity: 0, y: 10 }}
               animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.5, delay: 0.42, ease: [0.22, 1, 0.36, 1] }}
-              className="mt-9 flex flex-wrap items-center gap-4"
+              transition={{ duration: 0.35, delay: 0.16, ease: [0.22, 1, 0.36, 1] }}
+              className="mt-7 flex flex-wrap items-center gap-4"
             >
               <Button href="#projects" variant="primary">
                 <span>{t.hero.primaryCta}</span>
@@ -174,7 +174,7 @@ export function Hero() {
               {/* Tilted Location Sticker */}
               <div className="absolute -bottom-1 -left-2 z-20 -rotate-3 border-2 border-[var(--border)] bg-[var(--surface)] px-3.5 py-2 brutal-shadow-sm sm:-left-5">
                 <div className="flex items-center gap-2">
-                  <span className="inline-flex h-6 w-6 items-center justify-center border border-[var(--border)] bg-[var(--accent)] text-[#101010]">
+                  <span className="inline-flex h-6 w-6 items-center justify-center border border-[var(--border)] bg-[var(--accent)] text-[var(--accent-ink)]">
                     <MapPin className="h-3.5 w-3.5" aria-hidden="true" />
                   </span>
                   <span className="font-mono text-xs font-bold uppercase tracking-wider text-[var(--text-primary)]">

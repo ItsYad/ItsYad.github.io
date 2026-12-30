@@ -33,7 +33,7 @@ export function PlaceholderFrame({
       <span aria-hidden="true" className="absolute bottom-2.5 right-2.5 h-3 w-3 border-b-2 border-r-2 border-[var(--border)]" />
 
       {tag && (
-        <span className="absolute left-4 top-4 border border-[var(--border)] bg-[var(--accent)] px-2 py-0.5 font-mono text-[10px] font-bold uppercase tracking-wider text-[#101010]">
+        <span className="absolute left-4 top-4 border border-[var(--border)] bg-[var(--accent)] px-2 py-0.5 font-mono text-[10px] font-bold uppercase tracking-wider text-[var(--accent-ink)]">
           {tag}
         </span>
       )}

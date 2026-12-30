@@ -489,7 +489,7 @@ export const secondaryExperiences: SecondaryExperience[] = [
     media: [
       {
         type: "image",
-        src: "/images/achievements/tutas-batch2-2025.png",
+        src: "/images/achievements/tutas-contributor-2025.png",
         caption: { id: "Sertifikat Chief Marketing Officer TUTAS ITS Batch 2.", en: "Official CMO Certificate — TUTAS ITS Batch 2." },
       },
     ],

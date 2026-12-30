@@ -69,7 +69,7 @@ export function Achievements() {
                   <div className="grid gap-6 p-6 sm:p-8 lg:grid-cols-12 lg:items-center">
                     {/* Number & Icon */}
                     <div className="flex items-center gap-4 lg:col-span-3">
-                      <span className="inline-flex h-14 w-14 shrink-0 items-center justify-center border-2 border-[var(--border)] bg-[var(--accent)] font-display text-2xl font-bold text-[#101010] brutal-shadow-sm">
+                      <span className="inline-flex h-14 w-14 shrink-0 items-center justify-center border-2 border-[var(--border)] bg-[var(--accent)] font-display text-2xl font-bold text-[var(--accent-ink)] brutal-shadow-sm">
                         {item.number}
                       </span>
                       <div>
@@ -104,7 +104,7 @@ export function Achievements() {
                         type="button"
                         onClick={() => toggleCertificate(item.id)}
                         aria-expanded={isOpen}
-                        className="inline-flex items-center gap-2 border-2 border-[var(--border)] bg-[var(--bg)] px-4 py-2.5 font-mono text-xs font-bold uppercase tracking-wider text-[var(--text-primary)] brutal-interactive hover:bg-[var(--accent)] hover:text-[#101010] cursor-pointer"
+                        className="inline-flex items-center gap-2 border-2 border-[var(--border)] bg-[var(--bg)] px-4 py-2.5 font-mono text-xs font-bold uppercase tracking-wider text-[var(--text-primary)] brutal-interactive hover:bg-[var(--accent)] hover:text-[var(--accent-ink)] cursor-pointer"
                       >
                         <span>
                           {item.imagePath
@@ -194,7 +194,7 @@ export function Achievements() {
                   aria-pressed={isActive}
                   className={`border-2 border-[var(--border)] px-3.5 py-2 font-mono text-xs font-bold uppercase tracking-wider transition-colors cursor-pointer ${
                     isActive
-                      ? "bg-[var(--accent)] text-[#101010] brutal-shadow-sm"
+                      ? "bg-[var(--accent)] text-[var(--accent-ink)] brutal-shadow-sm"
                       : "bg-[var(--surface)] text-[var(--text-primary)] hover:bg-[var(--surface-muted)]"
                   }`}
                 >
@@ -248,7 +248,7 @@ export function Achievements() {
                           sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
                           className="object-contain p-2 transition-transform duration-300 group-hover:scale-[1.03]"
                         />
-                        <span className="absolute bottom-2.5 right-2.5 inline-flex items-center gap-1 border-2 border-[var(--border)] bg-[var(--accent)] px-2.5 py-1 font-mono text-[10px] font-bold uppercase tracking-wider text-[#101010] opacity-90 transition-opacity group-hover:opacity-100">
+                        <span className="absolute bottom-2.5 right-2.5 inline-flex items-center gap-1 border-2 border-[var(--border)] bg-[var(--accent)] px-2.5 py-1 font-mono text-[10px] font-bold uppercase tracking-wider text-[var(--accent-ink)] opacity-90 transition-opacity group-hover:opacity-100">
                           <Eye className="h-3 w-3" aria-hidden="true" />
                           <span>{t.achievements.previewCertificate}</span>
                         </span>
@@ -281,7 +281,7 @@ export function Achievements() {
                       <button
                         type="button"
                         onClick={() => setModalCertificate(cert)}
-                        className="inline-flex items-center gap-1.5 border-2 border-[var(--border)] bg-[var(--accent)] px-3 py-1.5 font-mono text-xs font-bold uppercase tracking-wider text-[#101010] brutal-interactive cursor-pointer"
+                        className="inline-flex items-center gap-1.5 border-2 border-[var(--border)] bg-[var(--accent)] px-3 py-1.5 font-mono text-xs font-bold uppercase tracking-wider text-[var(--accent-ink)] brutal-interactive cursor-pointer"
                       >
                         <Eye className="h-3.5 w-3.5" aria-hidden="true" />
                         <span>{t.achievements.previewCertificate}</span>

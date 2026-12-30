@@ -18,7 +18,7 @@ export function LanguageToggle({ className = "" }: { className?: string }) {
         aria-pressed={language === "id"}
         className={`h-full px-2.5 font-mono text-xs font-bold uppercase tracking-wider transition-colors cursor-pointer ${
           language === "id"
-            ? "bg-[var(--accent)] text-[#101010]"
+            ? "bg-[var(--accent)] text-[var(--accent-ink)]"
             : "text-[var(--text-primary)] hover:bg-[var(--surface-muted)]"
         }`}
       >
@@ -31,7 +31,7 @@ export function LanguageToggle({ className = "" }: { className?: string }) {
         aria-pressed={language === "en"}
         className={`h-full px-2.5 font-mono text-xs font-bold uppercase tracking-wider transition-colors cursor-pointer ${
           language === "en"
-            ? "bg-[var(--accent)] text-[#101010]"
+            ? "bg-[var(--accent)] text-[var(--accent-ink)]"
             : "text-[var(--text-primary)] hover:bg-[var(--surface-muted)]"
         }`}
       >
