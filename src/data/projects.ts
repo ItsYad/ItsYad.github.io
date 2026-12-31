@@ -1280,4 +1280,79 @@ export const projectsData: ProjectItem[] = [
     screenshotPlaceholder: "[ARCHITECTURE SPEC — Booking Lapangan API (Go & PostgreSQL)]",
     featured: true,
   },
+  {
+    id: "ets-backend-go",
+    number: "20",
+    title: {
+      id: "Go Backend Engineering & Task Manager API (ETSBackend)",
+      en: "Go Backend Engineering & Task Manager API (ETSBackend)",
+    },
+    category: "backend-engineering",
+    categoryLabel: {
+      id: "Rekayasa Backend",
+      en: "Backend Engineering",
+    },
+    projectType: {
+      id: "Layanan Go & Pengujian Otomatis",
+      en: "Go Services & Automated Testing",
+    },
+    context: {
+      id: "Pengembangan Backend Dasar · GitHub",
+      en: "Basic Backend Development · GitHub",
+    },
+    technologies: ["Go", "net/http", "REST API", "go test", "Modular Architecture"],
+    concept: {
+      id: "Kumpulan modul rekayasa backend berbahasa Go dari mata kuliah Pengembangan Backend Dasar, mencakup implementasi REST API Task Manager, sistem peminjaman sumber daya (template-ets), serta unit test terotomasi pada setiap modul.",
+      en: "A collection of Go backend engineering modules from Basic Backend Development coursework, including a Task Manager REST API, a resource lending system (template-ets), and automated `go test` suites per module.",
+    },
+    technicalHighlight: {
+      id: "6 modul progresif (pertemuan-01 s.d. pertemuan-06) + modul ETS (peminjaman.go, sumberdaya.go, models.go) dengan verifikasi `go test`.",
+      en: "6 progressive modules (pertemuan-01 through pertemuan-06) + ETS module (peminjaman.go, sumberdaya.go, models.go) verified via `go test`.",
+    },
+    role: {
+      id: "Backend Developer (Individu)",
+      en: "Backend Developer (Individual)",
+    },
+    rolePlaceholder: {
+      id: "[ROLE PLACEHOLDER — Peran spesifik menunggu konfirmasi]",
+      en: "[ROLE PLACEHOLDER — Specific role pending confirmation]",
+    },
+    ownershipNote: {
+      id: "Terhubung ke repository GitHub ItsYad/ETSBackend5053241042.",
+      en: "Connected to GitHub repository ItsYad/ETSBackend5053241042.",
+    },
+    features: {
+      id: [
+        "Task Manager REST API (pertemuan-06): pemisahan `api.go`, `store.go`, `main.go`, dan `main_test.go` untuk manajemen task berbasis HTTP.",
+        "Modul Evaluasi Tengah Semester (template-ets): pengelolaan domain peminjaman dan sumber daya (`peminjaman.go`, `sumberdaya.go`, `models.go`, `helper.go`).",
+        "Automated Unit Testing: setiap modul dilengkapi `main_test.go` untuk memvalidasi logika dan endpoint secara otomatis.",
+      ],
+      en: [
+        "Task Manager REST API (pertemuan-06): separated `api.go`, `store.go`, `main.go`, and `main_test.go` for HTTP-based task management.",
+        "Midterm Evaluation Module (template-ets): domain logic for resource lending (`peminjaman.go`, `sumberdaya.go`, `models.go`, `helper.go`).",
+        "Automated Unit Testing: each module includes `main_test.go` for automated logic and endpoint verification.",
+      ],
+    },
+    architectureNotes: {
+      id: "Menggunakan standar library Go (`net/http`, `testing`) dengan pemisahan handler HTTP, store in-memory, dan model domain.",
+      en: "Built with Go standard library (`net/http`, `testing`) separating HTTP handlers, in-memory storage, and domain models.",
+    },
+    endpointsOrModules: [
+      "pertemuan-06/api.go",
+      "pertemuan-06/store.go",
+      "template-ets/peminjaman.go",
+      "template-ets/sumberdaya.go",
+    ],
+    githubRepoName: "ETSBackend5053241042",
+    repoUrl: "https://github.com/ItsYad/ETSBackend5053241042",
+    repoPlaceholder: {
+      id: "[REPOSITORY LINK PLACEHOLDER]",
+      en: "[REPOSITORY LINK PLACEHOLDER]",
+    },
+    demoPlaceholder: {
+      id: "Backend Go Modules (Jalankan lokal via `go test ./...` / `go run`)",
+      en: "Backend Go Modules (Run locally via `go test ./...` / `go run`)",
+    },
+    screenshotPlaceholder: "[ARCHITECTURE SPEC — ETSBackend5053241042 (Go)]",
+  },
 ];
