@@ -76,7 +76,7 @@ function EntrepreneurshipCard({
                 sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
                 className="object-cover object-top transition-transform duration-300 group-hover:scale-[1.03]"
               />
-              <span className="absolute bottom-2.5 right-2.5 inline-flex items-center gap-1 border-2 border-[var(--border)] bg-[var(--accent)] px-2 py-0.5 font-mono text-[10px] font-bold uppercase text-[var(--accent-ink)]">
+              <span className="absolute bottom-2.5 right-2.5 inline-flex items-center gap-1 border-2 border-[var(--border)] bg-[var(--accent)] px-2 py-0.5 font-mono text-[10px] font-bold uppercase text-[#101010]">
                 <Images className="h-3 w-3" aria-hidden="true" />
                 <span>
                   {safeIdx + 1}/{slides.length}
@@ -94,7 +94,7 @@ function EntrepreneurshipCard({
                     type="button"
                     onClick={() => setSlideIdx((prev) => (prev - 1 + slides.length) % slides.length)}
                     aria-label="Previous venture slide"
-                    className="inline-flex h-7 w-7 items-center justify-center border border-[var(--border)] bg-[var(--surface)] text-[var(--text-primary)] hover:bg-[var(--accent)] hover:text-[var(--accent-ink)] cursor-pointer"
+                    className="inline-flex h-7 w-7 items-center justify-center border border-[var(--border)] bg-[var(--surface)] text-[var(--text-primary)] hover:bg-[var(--accent)] hover:text-[#101010] cursor-pointer"
                   >
                     <ChevronLeft className="h-3.5 w-3.5" aria-hidden="true" />
                   </button>
@@ -102,7 +102,7 @@ function EntrepreneurshipCard({
                     type="button"
                     onClick={() => setSlideIdx((prev) => (prev + 1) % slides.length)}
                     aria-label="Next venture slide"
-                    className="inline-flex h-7 w-7 items-center justify-center border border-[var(--border)] bg-[var(--surface)] text-[var(--text-primary)] hover:bg-[var(--accent)] hover:text-[var(--accent-ink)] cursor-pointer"
+                    className="inline-flex h-7 w-7 items-center justify-center border border-[var(--border)] bg-[var(--surface)] text-[var(--text-primary)] hover:bg-[var(--accent)] hover:text-[#101010] cursor-pointer"
                   >
                     <ChevronRight className="h-3.5 w-3.5" aria-hidden="true" />
                   </button>
@@ -143,7 +143,7 @@ function EntrepreneurshipCard({
         <button
           type="button"
           onClick={handleOpenAlbum}
-          className="inline-flex w-full items-center justify-center gap-2 border-2 border-[var(--border)] bg-[var(--accent)] px-3.5 py-2 font-mono text-xs font-bold uppercase tracking-wider text-[var(--accent-ink)] brutal-interactive cursor-pointer"
+          className="inline-flex w-full items-center justify-center gap-2 border-2 border-[var(--border)] bg-[var(--accent)] px-3.5 py-2 font-mono text-xs font-bold uppercase tracking-wider text-[#101010] brutal-interactive cursor-pointer"
         >
           <Images className="h-3.5 w-3.5" aria-hidden="true" />
           <span>{t.achievements.openGallery}</span>
@@ -197,7 +197,7 @@ export function Experience() {
         <div className="mb-16 border-t-2 border-[var(--border)] pt-14">
           <Reveal className="mb-8 flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
             <div>
-              <div className="inline-flex items-center gap-2 border-2 border-[var(--border)] bg-[var(--accent)] px-3 py-1 font-mono text-xs font-bold uppercase tracking-wider text-[var(--accent-ink)]">
+              <div className="inline-flex items-center gap-2 border-2 border-[var(--border)] bg-[var(--accent)] px-3 py-1 font-mono text-xs font-bold uppercase tracking-wider text-[#101010]">
                 <Briefcase className="h-3.5 w-3.5" aria-hidden="true" />
                 <span>02.B {"//"} WIRAUSAHA</span>
               </div>
@@ -247,7 +247,7 @@ export function Experience() {
                         <span className="font-mono text-[11px] font-bold uppercase tracking-wider text-[var(--text-secondary)]">
                           {item.organization}
                         </span>
-                        <span className="shrink-0 border border-[var(--border)] bg-[var(--accent)] px-2 py-0.5 font-mono text-[11px] font-bold text-[var(--accent-ink)]">
+                        <span className="shrink-0 border border-[var(--border)] bg-[var(--accent)] px-2 py-0.5 font-mono text-[11px] font-bold text-[#101010]">
                           {item.period[language]}
                         </span>
                       </div>
@@ -295,7 +295,7 @@ export function Experience() {
                               slides: media,
                             })
                           }
-                          className="inline-flex flex-1 items-center justify-center gap-1.5 border-2 border-[var(--border)] bg-[var(--bg)] px-3 py-1.5 font-mono text-[11px] font-bold uppercase tracking-wider text-[var(--text-primary)] hover:bg-[var(--accent)] hover:text-[var(--accent-ink)] cursor-pointer"
+                          className="inline-flex flex-1 items-center justify-center gap-1.5 border-2 border-[var(--border)] bg-[var(--bg)] px-3 py-1.5 font-mono text-[11px] font-bold uppercase tracking-wider text-[var(--text-primary)] hover:bg-[var(--accent)] hover:text-[#101010] cursor-pointer"
                         >
                           <Images className="h-3.5 w-3.5" aria-hidden="true" />
                           <span>

@@ -1,62 +1,55 @@
 "use client";
 
-import React, { useEffect, useState } from "react";
-import { useReducedMotion } from "framer-motion";
+import React, { useState } from "react";
 import { Pause, Play } from "lucide-react";
 import { usePortfolio } from "@/components/providers/PortfolioProvider";
 
-/** Kata besar yang berganti tiap 1 detik, huruf masuk satu per satu. */
 export function Marquee() {
-  const { language, t } = usePortfolio();
-  const [index, setIndex] = useState(0);
+  const { t } = usePortfolio();
   const [paused, setPaused] = useState(false);
-  const reduced = useReducedMotion();
-  const words = t.marquee.items;
 
-  useEffect(() => {
-    if (paused || reduced) return;
-    const timer = window.setInterval(() => setIndex((i) => (i + 1) % words.length), 1000);
-    return () => window.clearInterval(timer);
-  }, [paused, reduced, words.length]);
-
-  const word = words[index].toLowerCase();
+  const sequence = [...t.marquee.items, ...t.marquee.items, ...t.marquee.items];
 
   return (
-    <div className="bg-[#2447e5] text-white">
-      <div className="mx-auto max-w-7xl px-4 py-10 sm:px-6 lg:px-8">
-        <p className="text-sm">{language === "id" ? "Aku bergerak di" : "I work across"}</p>
-        <p key={word} aria-label={word} role="img" className="font-display text-5xl italic capitalize leading-tight sm:text-8xl lg:text-9xl">
-          {word.split("").map((char, i) => (
-            <span key={i} aria-hidden="true" className="flip-letter" style={{ animationDelay: `${i * 25}ms` }}>
-              {char}
-            </span>
+    <div
+      aria-label="Brand themes ticker"
+      className="marquee-container relative flex items-center overflow-hidden border-b-2 border-[var(--border)] bg-[var(--accent)] text-[#101010]"
+    >
+      <div className="flex w-full items-center overflow-hidden py-3.5 pr-12">
+        <div
+          className="animate-marquee flex items-center gap-8"
+          data-paused={paused ? "true" : "false"}
+        >
+          {/* Duplicate tracks for seamless loop */}
+          {[0, 1].map((track) => (
+            <div key={track} aria-hidden={track === 1} className="flex shrink-0 items-center gap-8">
+              {sequence.map((item, idx) => (
+                <span key={`${track}-${idx}`} className="flex items-center gap-8">
+                  <span className="font-display text-lg font-bold uppercase tracking-widest sm:text-xl">
+                    {item}
+                  </span>
+                  <span
+                    aria-hidden="true"
+                    className="inline-block h-2.5 w-2.5 rotate-45 border border-[#101010] bg-[#101010]"
+                  />
+                </span>
+              ))}
+            </div>
           ))}
-        </p>
-        <div className="mt-4 flex flex-wrap gap-2">
-          {words.map((w, i) => (
-            <button
-              key={w}
-              type="button"
-              aria-pressed={i === index}
-              onClick={() => {
-                setIndex(i);
-                setPaused(true);
-              }}
-              className={`min-h-11 cursor-pointer rounded-full border border-white px-5 capitalize ${i === index ? "bg-white text-[#2447e5]" : ""}`}
-            >
-              {w.toLowerCase()}
-            </button>
-          ))}
-          <button
-            type="button"
-            onClick={() => setPaused((p) => !p)}
-            aria-label={paused ? t.marquee.playLabel : t.marquee.pauseLabel}
-            className="inline-flex h-11 w-11 cursor-pointer items-center justify-center rounded-full border border-white"
-          >
-            {paused ? <Play className="h-4 w-4" aria-hidden="true" /> : <Pause className="h-4 w-4" aria-hidden="true" />}
-          </button>
         </div>
       </div>
+
+      {/* Accessible Motion Control */}
+      <button
+        type="button"
+        onClick={() => setPaused((prev) => !prev)}
+        aria-label={paused ? t.marquee.playLabel : t.marquee.pauseLabel}
+        aria-pressed={paused}
+        title={paused ? t.marquee.playLabel : t.marquee.pauseLabel}
+        className="absolute right-2 z-10 inline-flex h-8 w-8 items-center justify-center border-2 border-[#101010] bg-[var(--surface)] text-[var(--text-primary)] hover:bg-[#101010] hover:text-[#C5F467] cursor-pointer"
+      >
+        {paused ? <Play className="h-3.5 w-3.5" aria-hidden="true" /> : <Pause className="h-3.5 w-3.5" aria-hidden="true" />}
+      </button>
     </div>
   );
 }

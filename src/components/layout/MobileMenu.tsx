@@ -55,7 +55,7 @@ export function MobileMenu({ isOpen, onClose, links, activeSection }: MobileMenu
           {/* Top bar inside drawer */}
           <div className="flex h-16 items-center justify-between border-b-2 border-[var(--border)] px-5">
             <div className="flex items-center gap-2.5">
-              <span className="inline-flex h-9 w-9 items-center justify-center border-2 border-[var(--border)] bg-[var(--accent)] font-display text-sm font-bold text-[var(--accent-ink)]">
+              <span className="inline-flex h-9 w-9 items-center justify-center border-2 border-[var(--border)] bg-[var(--accent)] font-display text-sm font-bold text-[#101010]">
                 {profileData.monogram}
               </span>
               <span className="font-display text-sm font-bold uppercase tracking-wider">
@@ -89,7 +89,7 @@ export function MobileMenu({ isOpen, onClose, links, activeSection }: MobileMenu
                       onClick={onClose}
                       className={`flex items-center justify-between border-2 border-[var(--border)] px-4 py-4 font-display text-2xl font-bold uppercase tracking-tight transition-colors ${
                         isActive
-                          ? "bg-[var(--accent)] text-[var(--accent-ink)] brutal-shadow-sm"
+                          ? "bg-[var(--accent)] text-[#101010] brutal-shadow-sm"
                           : "bg-[var(--surface)] text-[var(--text-primary)] hover:bg-[var(--surface-muted)]"
                       }`}
                     >

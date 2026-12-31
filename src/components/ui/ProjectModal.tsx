@@ -83,9 +83,9 @@ export function ProjectModal({ project, onClose }: ProjectModalProps) {
             className="relative max-h-[90dvh] w-full max-w-3xl overflow-y-auto border-2 border-[var(--border)] bg-[var(--surface)] text-[var(--text-primary)] brutal-shadow"
           >
             {/* Header Bar */}
-            <div className="sticky top-0 z-20 flex items-center justify-between gap-4 border-b-2 border-[var(--border)] bg-[var(--accent)] px-5 py-4 text-[var(--accent-ink)]">
+            <div className="sticky top-0 z-20 flex items-center justify-between gap-4 border-b-2 border-[var(--border)] bg-[var(--accent)] px-5 py-4 text-[#101010]">
               <div className="flex items-center gap-3">
-                <span className="border border-[var(--border)] bg-[#101010] px-2 py-0.5 font-mono text-xs font-bold text-[var(--accent)]">
+                <span className="border border-[#101010] bg-[#101010] px-2 py-0.5 font-mono text-xs font-bold text-[#C5F467]">
                   {project.number}
                 </span>
                 <span className="font-mono text-xs font-bold uppercase tracking-wider">
@@ -98,7 +98,7 @@ export function ProjectModal({ project, onClose }: ProjectModalProps) {
                 type="button"
                 onClick={onClose}
                 aria-label={t.projects.closeModal}
-                className="inline-flex h-9 w-9 items-center justify-center border-2 border-[var(--border)] bg-[#FFFFFF] text-[#151817] hover:bg-[#101010] hover:text-white cursor-pointer"
+                className="inline-flex h-9 w-9 items-center justify-center border-2 border-[#101010] bg-[#FFFFFF] text-[#101010] hover:bg-[#101010] hover:text-[#C5F467] cursor-pointer"
               >
                 <X className="h-4 w-4" aria-hidden="true" />
               </button>
@@ -143,7 +143,7 @@ export function ProjectModal({ project, onClose }: ProjectModalProps) {
                             setShotIdx((prev) => (prev - 1 + shots.length) % shots.length)
                           }
                           aria-label="Previous screenshot"
-                          className="inline-flex h-7 w-7 items-center justify-center border border-[var(--border)] bg-[var(--surface)] text-[var(--text-primary)] hover:bg-[var(--accent)] hover:text-[var(--accent-ink)] cursor-pointer"
+                          className="inline-flex h-7 w-7 items-center justify-center border border-[var(--border)] bg-[var(--surface)] text-[var(--text-primary)] hover:bg-[var(--accent)] hover:text-[#101010] cursor-pointer"
                         >
                           <ChevronLeft className="h-3.5 w-3.5" aria-hidden="true" />
                         </button>
@@ -154,7 +154,7 @@ export function ProjectModal({ project, onClose }: ProjectModalProps) {
                           type="button"
                           onClick={() => setShotIdx((prev) => (prev + 1) % shots.length)}
                           aria-label="Next screenshot"
-                          className="inline-flex h-7 w-7 items-center justify-center border border-[var(--border)] bg-[var(--surface)] text-[var(--text-primary)] hover:bg-[var(--accent)] hover:text-[var(--accent-ink)] cursor-pointer"
+                          className="inline-flex h-7 w-7 items-center justify-center border border-[var(--border)] bg-[var(--surface)] text-[var(--text-primary)] hover:bg-[var(--accent)] hover:text-[#101010] cursor-pointer"
                         >
                           <ChevronRight className="h-3.5 w-3.5" aria-hidden="true" />
                         </button>
@@ -287,7 +287,7 @@ export function ProjectModal({ project, onClose }: ProjectModalProps) {
                       href={project.repoUrl}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center gap-2 border-2 border-[var(--border)] bg-[var(--accent)] px-4 py-2 font-mono text-xs font-bold uppercase tracking-wider text-[var(--accent-ink)] brutal-shadow-sm brutal-interactive"
+                      className="inline-flex items-center gap-2 border-2 border-[var(--border)] bg-[var(--accent)] px-4 py-2 font-mono text-xs font-bold uppercase tracking-wider text-[#101010] brutal-shadow-sm brutal-interactive"
                     >
                       <GithubIcon className="h-3.5 w-3.5" />
                       <span>{t.projects.viewRepository}</span>
@@ -309,7 +309,7 @@ export function ProjectModal({ project, onClose }: ProjectModalProps) {
                       href={project.demoUrl}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center gap-2 border-2 border-[var(--border)] bg-[var(--surface)] px-4 py-2 font-mono text-xs font-bold uppercase tracking-wider text-[var(--text-primary)] brutal-shadow-sm brutal-interactive hover:bg-[var(--accent)] hover:text-[var(--accent-ink)]"
+                      className="inline-flex items-center gap-2 border-2 border-[var(--border)] bg-[var(--surface)] px-4 py-2 font-mono text-xs font-bold uppercase tracking-wider text-[var(--text-primary)] brutal-shadow-sm brutal-interactive hover:bg-[var(--accent)] hover:text-[#101010]"
                     >
                       <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
                       <span>{t.projects.openLiveDemo}</span>

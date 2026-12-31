@@ -1,32 +1,32 @@
 @import "tailwindcss";
 
 :root {
-  --bg: #F3F4F2;
+  --bg: #F3F0E8;
   --surface: #FFFFFF;
-  --text-primary: #151817;
-  --text-secondary: #565C58;
-  --accent: #2447E5;
-  --accent-ink: #FFFFFF;
-  --border: #C7CBC4;
-  --surface-muted: #DFE3E0;
-  --shadow-color: transparent;
+  --text-primary: #101010;
+  --text-secondary: #6B6B6B;
+  --accent: #C5F467;
+  --accent-ink: #101010;
+  --border: #101010;
+  --surface-muted: #E8E3D7;
+  --shadow-color: #101010;
 }
 
 html.dark,
 [data-theme="dark"] {
-  --bg: #111413;
-  --surface: #1A1E1C;
-  --text-primary: #F3F4F2;
-  --text-secondary: #A7AEA9;
-  --accent: #93A8FF;
-  --accent-ink: #111413;
-  --border: #39403C;
-  --surface-muted: #222724;
-  --shadow-color: transparent;
+  --bg: #101010;
+  --surface: #1A1A1A;
+  --text-primary: #F3F0E8;
+  --text-secondary: #A0A0A0;
+  --accent: #C5F467;
+  --accent-ink: #101010;
+  --border: #F3F0E8;
+  --surface-muted: #242424;
+  --shadow-color: #F3F0E8;
 }
 
 @theme inline {
-  --font-display: var(--font-newsreader), Georgia, serif;
+  --font-display: var(--font-space-grotesk), system-ui, sans-serif;
   --font-sans: var(--font-inter), system-ui, sans-serif;
   --font-mono: var(--font-jetbrains-mono), ui-monospace, monospace;
 }
@@ -151,41 +151,5 @@ a {
 
 ::selection {
   background-color: var(--accent);
-  color: var(--accent-ink);
+  color: #101010;
 }
-
-/* Gaya editorial: judul serif, tanpa huruf kapital semua */
-.font-display { text-transform: none !important; font-weight: 400 !important; letter-spacing: -0.01em !important; }
-.grain-overlay, .editorial-grid-bg { display: none; }
-
-/* Huruf berbalik masuk */
-.flip-letter { display: inline-block; transform-origin: 50% 100%; animation: flip-in .35s cubic-bezier(.2,.8,.2,1) both; }
-@keyframes flip-in { from { opacity: 0; transform: translateY(40px) rotateX(-90deg); } }
-
-/* Intro: hanya tampil jika <html> punya kelas zr-intro */
-.intro { display: none; }
-html.zr-intro { overflow: hidden; }
-html.zr-intro .intro { display: block; position: fixed; inset: 0; z-index: 100; overflow: hidden; background: #0e0c0a; animation: intro-out .65s cubic-bezier(.22,1,.36,1) 3.7s forwards; }
-.intro-fit { position: absolute; left: 50%; top: 50%; width: 1280px; height: 860px; transform: translate(-50%, -50%) scale(var(--intro-scale, 1)); }
-.intro-scene { position: absolute; inset: 0; transform-origin: 778px 460px; will-change: transform; backface-visibility: hidden; animation: intro-camera 3.9s cubic-bezier(.45,0,.15,1) forwards; }
-.intro-scene img { position: absolute; inset: 0; width: 1280px; height: 860px; max-width: none; }
-.intro-screen { position: absolute; left: 602px; top: 359px; width: 352px; height: 199px; clip-path: polygon(0 14px, 342px 0, 100% 100%, 5px 100%); }
-.intro-boot, .intro-flash { position: absolute; inset: 0; }
-.intro-boot { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; background: #0a0c0c; color: #f3f4f2; animation: intro-out .55s ease-out 1.55s forwards; }
-.intro-logo { font-family: var(--font-newsreader), serif; font-style: italic; font-size: 52px; line-height: 1; }
-.intro-bar { display: block; width: 90px; height: 3px; background: #333a36; }
-.intro-bar i { display: block; height: 3px; background: #f3f4f2; transform-origin: left; animation: intro-load 1s ease-in-out .45s both; }
-.intro-flash { background: var(--bg); animation: intro-in .85s ease-in-out 2.95s both; }
-.intro-skip { position: absolute; right: 32px; bottom: 32px; min-height: 44px; padding: 0 22px; border-radius: 99px; border: 1px solid #8a928d; background: #151817; color: #f3f4f2; cursor: pointer; transition: opacity .2s ease; }
-.intro-skip:hover { opacity: 0.9; }
-@keyframes intro-camera {
-  0% { transform: scale(1.04); }
-  52% { transform: scale(1); }
-  100% { transform: scale(5.2); }
-}
-@keyframes intro-load { from { transform: scaleX(0); } }
-@keyframes intro-in { from { opacity: 0; } }
-@keyframes intro-out { to { opacity: 0; visibility: hidden; } }
-
-/* Cegah isi grid melebar melewati layar HP */
-.grid > * { min-width: 0; }

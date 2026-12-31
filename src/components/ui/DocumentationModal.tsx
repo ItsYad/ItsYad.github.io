@@ -88,9 +88,9 @@ export function DocumentationModal({ collection, onClose }: DocumentationModalPr
             className="relative max-h-[90dvh] w-full max-w-4xl overflow-y-auto border-2 border-[var(--border)] bg-[var(--surface)] text-[var(--text-primary)] brutal-shadow"
           >
             {/* Header */}
-            <div className="sticky top-0 z-20 flex items-center justify-between gap-4 border-b-2 border-[var(--border)] bg-[var(--accent)] px-5 py-4 text-[var(--accent-ink)]">
+            <div className="sticky top-0 z-20 flex items-center justify-between gap-4 border-b-2 border-[var(--border)] bg-[var(--accent)] px-5 py-4 text-[#101010]">
               <div className="flex items-center gap-3">
-                <span className="border border-[var(--border)] bg-[#101010] px-2 py-0.5 font-mono text-xs font-bold text-[var(--accent)]">
+                <span className="border border-[#101010] bg-[#101010] px-2 py-0.5 font-mono text-xs font-bold text-[#C5F467]">
                   {collection.number}
                 </span>
                 <span className="font-mono text-xs font-bold uppercase tracking-wider">
@@ -103,7 +103,7 @@ export function DocumentationModal({ collection, onClose }: DocumentationModalPr
                 type="button"
                 onClick={onClose}
                 aria-label={t.achievements.closeGallery}
-                className="inline-flex h-9 w-9 items-center justify-center border-2 border-[var(--border)] bg-[#FFFFFF] text-[#151817] hover:bg-[#101010] hover:text-white cursor-pointer"
+                className="inline-flex h-9 w-9 items-center justify-center border-2 border-[#101010] bg-[#FFFFFF] text-[#101010] hover:bg-[#101010] hover:text-[#C5F467] cursor-pointer"
               >
                 <X className="h-4 w-4" aria-hidden="true" />
               </button>
@@ -165,7 +165,7 @@ export function DocumentationModal({ collection, onClose }: DocumentationModalPr
                           )
                         }
                         aria-label="Previous slide"
-                        className="inline-flex h-8 w-8 items-center justify-center border-2 border-[var(--border)] bg-[var(--surface)] text-[var(--text-primary)] hover:bg-[var(--accent)] hover:text-[var(--accent-ink)] cursor-pointer"
+                        className="inline-flex h-8 w-8 items-center justify-center border-2 border-[var(--border)] bg-[var(--surface)] text-[var(--text-primary)] hover:bg-[var(--accent)] hover:text-[#101010] cursor-pointer"
                       >
                         <ChevronLeft className="h-4 w-4" aria-hidden="true" />
                       </button>
@@ -178,7 +178,7 @@ export function DocumentationModal({ collection, onClose }: DocumentationModalPr
                           setSlideIdx((prev) => (prev + 1) % collection.slides.length)
                         }
                         aria-label="Next slide"
-                        className="inline-flex h-8 w-8 items-center justify-center border-2 border-[var(--border)] bg-[var(--surface)] text-[var(--text-primary)] hover:bg-[var(--accent)] hover:text-[var(--accent-ink)] cursor-pointer"
+                        className="inline-flex h-8 w-8 items-center justify-center border-2 border-[var(--border)] bg-[var(--surface)] text-[var(--text-primary)] hover:bg-[var(--accent)] hover:text-[#101010] cursor-pointer"
                       >
                         <ChevronRight className="h-4 w-4" aria-hidden="true" />
                       </button>
@@ -199,7 +199,7 @@ export function DocumentationModal({ collection, onClose }: DocumentationModalPr
                         onClick={() => setSlideIdx(idx)}
                         className={`inline-flex items-center gap-1.5 border-2 border-[var(--border)] px-2.5 py-1.5 font-mono text-xs font-bold cursor-pointer ${
                           isSelected
-                            ? "bg-[var(--accent)] text-[var(--accent-ink)]"
+                            ? "bg-[var(--accent)] text-[#101010]"
                             : "bg-[var(--bg)] text-[var(--text-primary)] hover:bg-[var(--surface-muted)]"
                         }`}
                       >

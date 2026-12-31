@@ -35,7 +35,7 @@ export function Skills() {
               aria-pressed={focusedDomain === "all"}
               className={`border-2 border-[var(--border)] px-3.5 py-2 font-mono text-xs font-bold uppercase tracking-wider transition-colors cursor-pointer ${
                 focusedDomain === "all"
-                  ? "bg-[var(--accent)] text-[var(--accent-ink)] brutal-shadow-sm"
+                  ? "bg-[var(--accent)] text-[#101010] brutal-shadow-sm"
                   : "bg-[var(--surface)] text-[var(--text-primary)] hover:bg-[var(--surface-muted)]"
               }`}
             >
@@ -51,7 +51,7 @@ export function Skills() {
                   aria-pressed={active}
                   className={`border-2 border-[var(--border)] px-3.5 py-2 font-mono text-xs font-bold uppercase tracking-wider transition-colors cursor-pointer ${
                     active
-                      ? "bg-[var(--accent)] text-[var(--accent-ink)] brutal-shadow-sm"
+                      ? "bg-[var(--accent)] text-[#101010] brutal-shadow-sm"
                       : "bg-[var(--surface)] text-[var(--text-primary)] hover:bg-[var(--surface-muted)]"
                   }`}
                 >
@@ -83,7 +83,7 @@ export function Skills() {
                     <div
                       className={`flex items-center justify-between border-b-2 border-[var(--border)] px-6 py-4 ${
                         isAccentHeader
-                          ? "bg-[var(--accent)] text-[var(--accent-ink)]"
+                          ? "bg-[var(--accent)] text-[#101010]"
                           : "bg-[var(--surface-muted)] text-[var(--text-primary)]"
                       }`}
                     >
@@ -107,7 +107,7 @@ export function Skills() {
                         {cat.skills[language].map((skill) => (
                           <li
                             key={skill}
-                            className="border-2 border-[var(--border)] bg-[var(--bg)] px-3 py-1.5 font-mono text-xs font-bold text-[var(--text-primary)] transition-colors hover:bg-[var(--accent)] hover:text-[var(--accent-ink)]"
+                            className="border-2 border-[var(--border)] bg-[var(--bg)] px-3 py-1.5 font-mono text-xs font-bold text-[var(--text-primary)] transition-colors hover:bg-[var(--accent)] hover:text-[#101010]"
                           >
                             {skill}
                           </li>

@@ -38,19 +38,19 @@ export function About() {
                     sizes="(max-width: 1024px) 100vw, 420px"
                     className="object-cover object-top"
                   />
-                  <div className="absolute left-3 top-3 border-2 border-[var(--border)] bg-[var(--bg)] px-2.5 py-1 font-mono text-[10px] font-bold uppercase tracking-widest text-[var(--text-primary)]">
+                  <div className="absolute left-3 top-3 border-2 border-[var(--border)] bg-[var(--bg)] px-2.5 py-1 font-mono text-[10px] font-bold uppercase tracking-widest text-[var(--ink)]">
                     01 // PERSPECTIVE
                   </div>
                 </div>
                 <div className="border-t-2 border-[var(--border)] bg-[var(--surface)] px-4 py-2.5">
-                  <p className="font-mono text-[11px] font-bold uppercase tracking-wider text-[var(--text-secondary)]">
+                  <p className="font-mono text-[11px] font-bold uppercase tracking-wider text-[var(--muted)]">
                     {t.about.photoCaption}
                   </p>
                 </div>
               </div>
 
-              {/* Operating Principle Stamp */}
-              <div className="relative z-10 mt-4 ml-4 border-2 border-[var(--border)] bg-[var(--accent)] p-5 text-[var(--accent-ink)] brutal-shadow sm:ml-8">
+              {/* Overlapping Operating Principle Stamp */}
+              <div className="relative z-10 -mt-8 ml-4 border-2 border-[var(--border)] bg-[var(--accent)] p-5 text-[#101010] brutal-shadow sm:ml-8">
                 <p className="font-mono text-[11px] font-bold uppercase tracking-widest">
                   {t.about.philosophyLabel}
                 </p>
@@ -110,14 +110,14 @@ export function About() {
                     key={pillar.id}
                     className={`flex flex-col justify-between border-2 border-[var(--border)] p-5 brutal-shadow-sm ${
                       index === 1
-                        ? "bg-[var(--accent)] text-[var(--accent-ink)]"
+                        ? "bg-[var(--accent)] text-[#101010]"
                         : "bg-[var(--surface)] text-[var(--text-primary)]"
                     }`}
                   >
                     <div>
                       <span
                         className={`font-mono text-xs font-bold ${
-                          index === 1 ? "text-[var(--accent-ink)]" : "text-[var(--text-secondary)]"
+                          index === 1 ? "text-[#101010]" : "text-[var(--text-secondary)]"
                         }`}
                       >
                         {pillar.number}
@@ -128,7 +128,7 @@ export function About() {
                     </div>
                     <p
                       className={`mt-4 text-sm leading-relaxed ${
-                        index === 1 ? "text-[var(--accent-ink)]/85" : "text-[var(--text-secondary)]"
+                        index === 1 ? "text-[#101010]/85" : "text-[var(--text-secondary)]"
                       }`}
                     >
                       {pillar.description[language]}

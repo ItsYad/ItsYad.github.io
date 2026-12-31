@@ -1,12 +1,12 @@
 import type { Metadata, Viewport } from "next";
-import { Newsreader, Inter, JetBrains_Mono } from "next/font/google";
+import { Space_Grotesk, Inter, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
 import { PortfolioProvider } from "@/components/providers/PortfolioProvider";
 
-const newsreader = Newsreader({
+const spaceGrotesk = Space_Grotesk({
   subsets: ["latin"],
-  style: ["normal", "italic"],
-  variable: "--font-newsreader",
+  weight: ["400", "500", "600", "700"],
+  variable: "--font-space-grotesk",
   display: "swap",
 });
 
@@ -80,15 +80,6 @@ const themeAndLangInitScript = `
       document.documentElement.lang = 'id';
     }
   } catch (e) {}
-  try {
-    // Intro hanya untuk layar lebar, sekali per kunjungan, dan bukan untuk reduced motion
-    var wide = window.matchMedia('(min-width: 900px)').matches;
-    var calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    if (wide && !calm && !sessionStorage.getItem('zr-intro-seen') && !location.hash) {
-      document.documentElement.style.setProperty('--intro-scale', Math.max(innerWidth / 1280, innerHeight / 860));
-      document.documentElement.classList.add('zr-intro');
-    }
-  } catch (e) {}
 })();
 `;
 
@@ -101,12 +92,12 @@ export default function RootLayout({
     <html
       lang="id"
       suppressHydrationWarning
-      className={`${newsreader.variable} ${inter.variable} ${jetbrainsMono.variable}`}
+      className={`${spaceGrotesk.variable} ${inter.variable} ${jetbrainsMono.variable}`}
     >
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeAndLangInitScript }} />
       </head>
-      <body className="min-h-screen antialiased ">
+      <body className="min-h-screen antialiased selection:bg-[#C5F467] selection:text-[#101010]">
         <div className="grain-overlay" aria-hidden="true" />
         <PortfolioProvider>{children}</PortfolioProvider>
       </body>

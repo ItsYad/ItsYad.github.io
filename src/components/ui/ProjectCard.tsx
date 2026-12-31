@@ -39,7 +39,7 @@ export function ProjectCard({
         isFeaturedSpan ? "md:col-span-2" : ""
       } ${
         isSelected
-          ? "bg-[var(--accent)] text-[var(--accent-ink)] brutal-shadow"
+          ? "bg-[var(--accent)] text-[#101010] brutal-shadow"
           : "bg-[var(--surface)] text-[var(--text-primary)] brutal-shadow-sm hover:bg-[var(--surface-muted)]"
       }`}
     >
@@ -74,7 +74,7 @@ export function ProjectCard({
               </span>
             )}
             {project.featured && (
-              <span className="border border-[var(--border)] bg-[var(--accent)] px-2 py-0.5 font-mono text-[10px] font-bold uppercase tracking-wider text-[var(--accent-ink)]">
+              <span className="border border-[var(--border)] bg-[var(--accent)] px-2 py-0.5 font-mono text-[10px] font-bold uppercase tracking-wider text-[#101010]">
                 {t.projects.featuredBadge}
               </span>
             )}
@@ -120,7 +120,7 @@ export function ProjectCard({
                         type="button"
                         onClick={() => setSlideIdx((prev) => (prev - 1 + shots.length) % shots.length)}
                         aria-label="Previous screenshot"
-                        className="inline-flex h-6 w-6 items-center justify-center border border-[var(--border)] bg-[var(--surface)] text-[var(--text-primary)] hover:bg-[var(--accent)] hover:text-[var(--accent-ink)] cursor-pointer"
+                        className="inline-flex h-6 w-6 items-center justify-center border border-[var(--border)] bg-[var(--surface)] text-[var(--text-primary)] hover:bg-[var(--accent)] hover:text-[#101010] cursor-pointer"
                       >
                         <ChevronLeft className="h-3 w-3" aria-hidden="true" />
                       </button>
@@ -128,7 +128,7 @@ export function ProjectCard({
                         type="button"
                         onClick={() => setSlideIdx((prev) => (prev + 1) % shots.length)}
                         aria-label="Next screenshot"
-                        className="inline-flex h-6 w-6 items-center justify-center border border-[var(--border)] bg-[var(--surface)] text-[var(--text-primary)] hover:bg-[var(--accent)] hover:text-[var(--accent-ink)] cursor-pointer"
+                        className="inline-flex h-6 w-6 items-center justify-center border border-[var(--border)] bg-[var(--surface)] text-[var(--text-primary)] hover:bg-[var(--accent)] hover:text-[#101010] cursor-pointer"
                       >
                         <ChevronRight className="h-3 w-3" aria-hidden="true" />
                       </button>
@@ -144,7 +144,7 @@ export function ProjectCard({
             <div className="flex flex-wrap items-center gap-2">
               <span
                 className={`font-mono text-[11px] font-bold uppercase tracking-wider ${
-                  isSelected ? "text-[var(--accent-ink)]/80" : "text-[var(--text-secondary)]"
+                  isSelected ? "text-[#101010]/80" : "text-[var(--text-secondary)]"
                 }`}
               >
                 {project.projectType[language]}
@@ -154,7 +154,7 @@ export function ProjectCard({
                   <span aria-hidden="true" className="opacity-50">·</span>
                   <span
                     className={`font-mono text-[11px] font-bold ${
-                      isSelected ? "text-[var(--accent-ink)]" : "text-[var(--text-primary)]"
+                      isSelected ? "text-[#101010]" : "text-[var(--text-primary)]"
                     }`}
                   >
                     {project.context[language]}
@@ -169,7 +169,7 @@ export function ProjectCard({
 
             <p
               className={`mt-3 text-sm leading-relaxed sm:text-base ${
-                isSelected ? "text-[var(--accent-ink)]/90" : "text-[var(--text-secondary)]"
+                isSelected ? "text-[#101010]/90" : "text-[var(--text-secondary)]"
               }`}
             >
               {project.concept[language]}
@@ -179,7 +179,7 @@ export function ProjectCard({
               <p
                 className={`mt-3 border-l-2 pl-3 font-mono text-xs leading-relaxed ${
                   isSelected
-                    ? "border-[var(--border)] text-[var(--accent-ink)]"
+                    ? "border-[#101010] text-[#101010]"
                     : "border-[var(--border)] text-[var(--text-primary)]"
                 }`}
               >
@@ -216,7 +216,7 @@ export function ProjectCard({
               aria-label={`${t.projects.viewRepository} — ${project.title[language]}`}
               className={`inline-flex items-center gap-1.5 border-2 border-[var(--border)] px-3 py-2 font-mono text-xs font-bold uppercase tracking-wider brutal-interactive ${
                 isSelected
-                  ? "bg-[#FFFFFF] text-[var(--accent-ink)]"
+                  ? "bg-[#FFFFFF] text-[#101010]"
                   : "bg-[var(--bg)] text-[var(--text-primary)] hover:bg-[var(--surface-muted)]"
               }`}
             >
@@ -243,8 +243,8 @@ export function ProjectCard({
             onClick={() => onSelect(project)}
             className={`inline-flex items-center gap-1.5 border-2 border-[var(--border)] px-3.5 py-2 font-mono text-xs font-bold uppercase tracking-wider brutal-interactive cursor-pointer ${
               isSelected
-                ? "bg-[#101010] text-[var(--accent)]"
-                : "bg-[var(--accent)] text-[var(--accent-ink)]"
+                ? "bg-[#101010] text-[#C5F467]"
+                : "bg-[var(--accent)] text-[#101010]"
             }`}
           >
             <span>{t.projects.viewDetails}</span>

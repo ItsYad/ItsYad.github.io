@@ -40,7 +40,7 @@ export function ExperienceItem({ item, index }: ExperienceItemProps) {
         {/* Left Column: Index + Logo Placeholder + Period */}
         <div className="flex flex-col gap-4 lg:col-span-4">
           <div className="flex items-center justify-between gap-3">
-            <span className="inline-flex border-2 border-[var(--border)] bg-[var(--accent)] px-2.5 py-1 font-mono text-xs font-bold text-[var(--accent-ink)]">
+            <span className="inline-flex border-2 border-[var(--border)] bg-[var(--accent)] px-2.5 py-1 font-mono text-xs font-bold text-[#101010]">
               {numberLabel} {"//"} ROLE
             </span>
             <span className="font-mono text-xs font-bold uppercase tracking-wider text-[var(--text-secondary)]">
@@ -81,7 +81,7 @@ export function ExperienceItem({ item, index }: ExperienceItemProps) {
               type="button"
               onClick={() => setExpanded((prev) => !prev)}
               aria-expanded={expanded}
-              className="inline-flex items-center gap-2 border-2 border-[var(--border)] bg-[var(--bg)] px-4 py-2 font-mono text-xs font-bold uppercase tracking-wider text-[var(--text-primary)] brutal-interactive hover:bg-[var(--accent)] hover:text-[var(--accent-ink)] cursor-pointer"
+              className="inline-flex items-center gap-2 border-2 border-[var(--border)] bg-[var(--bg)] px-4 py-2 font-mono text-xs font-bold uppercase tracking-wider text-[var(--text-primary)] brutal-interactive hover:bg-[var(--accent)] hover:text-[#101010] cursor-pointer"
             >
               <span>{expanded ? t.experience.hideDetails : t.experience.showDetails}</span>
               {expanded ? (
@@ -141,7 +141,7 @@ export function ExperienceItem({ item, index }: ExperienceItemProps) {
                                     setSlideIdx((prev) => (prev - 1 + slides.length) % slides.length)
                                   }
                                   aria-label="Previous slide"
-                                  className="inline-flex h-6 w-6 items-center justify-center border border-[var(--border)] bg-[var(--surface)] text-[var(--text-primary)] hover:bg-[var(--accent)] hover:text-[var(--accent-ink)] cursor-pointer"
+                                  className="inline-flex h-6 w-6 items-center justify-center border border-[var(--border)] bg-[var(--surface)] text-[var(--text-primary)] hover:bg-[var(--accent)] hover:text-[#101010] cursor-pointer"
                                 >
                                   <ChevronLeft className="h-3.5 w-3.5" aria-hidden="true" />
                                 </button>
@@ -149,7 +149,7 @@ export function ExperienceItem({ item, index }: ExperienceItemProps) {
                                   type="button"
                                   onClick={() => setSlideIdx((prev) => (prev + 1) % slides.length)}
                                   aria-label="Next slide"
-                                  className="inline-flex h-6 w-6 items-center justify-center border border-[var(--border)] bg-[var(--surface)] text-[var(--text-primary)] hover:bg-[var(--accent)] hover:text-[var(--accent-ink)] cursor-pointer"
+                                  className="inline-flex h-6 w-6 items-center justify-center border border-[var(--border)] bg-[var(--surface)] text-[var(--text-primary)] hover:bg-[var(--accent)] hover:text-[#101010] cursor-pointer"
                                 >
                                   <ChevronRight className="h-3.5 w-3.5" aria-hidden="true" />
                                 </button>

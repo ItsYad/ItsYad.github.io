@@ -19,15 +19,15 @@ export function Navbar() {
     { id: "experience", href: "#experience", label: t.nav.experience, index: "02" },
     { id: "projects", href: "#projects", label: t.nav.projects, index: "03" },
     { id: "skills", href: "#skills", label: t.nav.skills, index: "04" },
-    { id: "gallery", href: "#gallery", label: t.nav.gallery, index: "05" },
-    { id: "contact", href: "#contact", label: t.nav.contact, index: "06" },
+    { id: "gallery", href: "#gallery", label: t.nav.gallery, index: "06" },
+    { id: "contact", href: "#contact", label: t.nav.contact, index: "07" },
   ];
 
   return (
     <>
       <a
         href="#main-content"
-        className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[60] focus:border-2 focus:border-[var(--border)] focus:bg-[var(--accent)] focus:px-4 focus:py-2 focus:font-mono focus:text-xs focus:font-bold focus:uppercase focus:text-[var(--accent-ink)]"
+        className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[60] focus:border-2 focus:border-[var(--border)] focus:bg-[var(--accent)] focus:px-4 focus:py-2 focus:font-mono focus:text-xs focus:font-bold focus:uppercase focus:text-[#101010]"
       >
         {t.nav.skipToContent}
       </a>
@@ -40,7 +40,7 @@ export function Navbar() {
             className="group flex items-center gap-3 focus-visible:outline-none"
             aria-label={`${profileData.displayName} — Home`}
           >
-            <span className="inline-flex h-9 w-9 items-center justify-center border-2 border-[var(--border)] bg-[var(--accent)] font-display text-sm font-bold tracking-tight text-[var(--accent-ink)] brutal-shadow-sm transition-transform group-hover:-translate-x-0.5 group-hover:-translate-y-0.5">
+            <span className="inline-flex h-9 w-9 items-center justify-center border-2 border-[var(--border)] bg-[var(--accent)] font-display text-sm font-bold tracking-tight text-[#101010] brutal-shadow-sm transition-transform group-hover:-translate-x-0.5 group-hover:-translate-y-0.5">
               {profileData.monogram}
             </span>
             <span className="hidden font-display text-sm font-bold uppercase tracking-wider text-[var(--text-primary)] sm:inline-block">
@@ -59,7 +59,7 @@ export function Navbar() {
                   aria-current={isActive ? "page" : undefined}
                   className={`relative px-3 py-1.5 font-mono text-xs font-bold uppercase tracking-wider transition-colors ${
                     isActive
-                      ? "bg-[var(--accent)] text-[var(--accent-ink)] border-2 border-[var(--border)]"
+                      ? "bg-[var(--accent)] text-[#101010] border-2 border-[var(--border)]"
                       : "text-[var(--text-primary)] border-2 border-transparent hover:border-[var(--border)] hover:bg-[var(--surface)]"
                   }`}
                 >
@@ -81,7 +81,7 @@ export function Navbar() {
               onClick={() => setMobileOpen(true)}
               aria-label={t.nav.openMenu}
               aria-expanded={mobileOpen}
-              className="inline-flex h-9 w-9 items-center justify-center border-2 border-[var(--border)] bg-[var(--surface)] text-[var(--text-primary)] brutal-shadow-sm brutal-interactive hover:bg-[var(--accent)] hover:text-[var(--accent-ink)] md:hidden cursor-pointer"
+              className="inline-flex h-9 w-9 items-center justify-center border-2 border-[var(--border)] bg-[var(--surface)] text-[var(--text-primary)] brutal-shadow-sm brutal-interactive hover:bg-[var(--accent)] hover:text-[#101010] md:hidden cursor-pointer"
             >
               <Menu className="h-4 w-4" aria-hidden="true" />
             </button>
