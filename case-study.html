@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Studi Kasus: Event Ticketing &amp; Booking System | Ziyad Raziq</title>
+  <meta name="description" content="Studi kasus proyek Event Ticketing & Booking System menggunakan Python, FastAPI, Clean Architecture, DDD, CQRS, dan PostgreSQL.">
+  <meta property="og:title" content="Studi Kasus: Event Ticketing & Booking System | Ziyad Raziq">
+  <meta property="og:description" content="Studi kasus arsitektur backend Event Ticketing & Booking System dengan Python, FastAPI, Clean Architecture, DDD, CQRS, dan PostgreSQL.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://itsyad.github.io/case-study.html">
+  <meta property="og:image" content="https://itsyad.github.io/assets/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://itsyad.github.io/assets/og-image.jpg">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#case-main" id="cs-skip">Lewati ke studi kasus</a>
+  <div class="film-grain" aria-hidden="true"></div>
+  <div id="mood-ripple" class="mood-ripple" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="Ziyad beranda">
+        ziyad<span class="brand-dot">.</span>
+      </a>
+
+      <div class="header-controls">
+        <div class="lang-switch" role="group" aria-label="Pilih bahasa">
+          <button type="button" class="lang-btn is-active" data-lang-target="id" aria-pressed="true">ID</button>
+          <button type="button" class="lang-btn" data-lang-target="en" aria-pressed="false">EN</button>
+        </div>
+        <div class="mood-switch" role="group" aria-label="Pilih suasana tampilan">
+          <button type="button" class="mood-btn is-active" data-mood-target="kalem" aria-pressed="true">Kalem</button>
+          <button type="button" class="mood-btn" data-mood-target="ceria" aria-pressed="false">Ceria</button>
+        </div>
+        <a href="assets/cv.pdf" target="_blank" rel="noopener noreferrer" class="btn-cv btn-cv--mobile" data-cv-link>CV</a>
+        <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Buka menu navigasi">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+
+      <nav id="primary-nav" class="site-nav" aria-label="Navigasi studi kasus">
+        <a href="index.html#ngoding" id="cs-back-nav">Kembali ke Portofolio</a>
+        <a href="https://github.com/ItsYad/Event-Ticketing-Booking-System" target="_blank" rel="noopener noreferrer" id="cs-repo-nav">Repository GitHub</a>
+        <a href="assets/cv.pdf" target="_blank" rel="noopener noreferrer" class="btn-cv" data-cv-link id="cs-cv-nav">Unduh CV</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="case-main" class="case-study-page">
+    <div class="container case-study-container">
+      <a href="index.html#ngoding" class="text-link cs-back-link" id="cs-back-top">Kembali ke Scene 01: Ngoding</a>
+
+      <header class="cs-header">
+        <p class="eyebrow" id="cs-eyebrow">Studi Kasus · Rekayasa Backend</p>
+        <h1 id="cs-title">Event Ticketing &amp; Booking System</h1>
+        <p class="lead" id="cs-subtitle">
+          Sistem backend pemesanan tiket acara berarsitektur Clean Architecture, Domain-Driven Design (DDD), dan CQRS dengan pemisahan 4 layer.
+        </p>
+        <ul class="tech-tags" aria-label="Teknologi">
+          <li>Python</li>
+          <li>FastAPI</li>
+          <li>PostgreSQL</li>
+          <li>SQLAlchemy</li>
+          <li>Alembic</li>
+          <li>Pytest</li>
+        </ul>
+      </header>
+
+      <article class="cs-flow" id="cs-flow">
+        <section class="cs-section" id="cs-summary">
+          <h2>1. Ringkasan</h2>
+          <p>Sistem backend pemesanan tiket acara berarsitektur Clean Architecture, Domain-Driven Design (DDD), dan CQRS dengan pemisahan layer Domain, Application, Infrastructure, dan Presentation.</p>
+        </section>
+
+        <section class="cs-section" id="cs-problem">
+          <h2>2. Masalah</h2>
+          <p>Alur pemesanan tiket acara membutuhkan pengelolaan batas waktu pembayaran (15 menit), validasi nominal pembayaran, pencegahan duplikasi check-in di gate, serta aturan pengajuan refund yang terkontrol.</p>
+        </section>
+
+        <section class="cs-section" id="cs-role">
+          <h2>3. Peran Saya</h2>
+          <p>Backend Developer pada proyek mata kuliah Konstruksi Perangkat Lunak (Week 12-13 Clean Architecture).</p>
+        </section>
+
+        <section class="cs-section" id="cs-decisions">
+          <h2>4. Keputusan Teknis</h2>
+          <ul>
+            <li>Memisahkan kode menjadi 4 layer: <code>src/domain</code>, <code>src/application</code>, <code>src/infrastructure</code>, dan <code>src/presentation</code>.</li>
+            <li>Menerapkan 4 Aggregate Roots (Event, Booking, Ticket, Refund), Money Value Object, dan Domain Events.</li>
+            <li>Menggunakan pola CQRS untuk memisahkan command dan query pada layer Application, serta dukungan PostgreSQL + In-Memory repository dengan migrasi Alembic.</li>
+          </ul>
+        </section>
+
+        <section class="cs-section" id="cs-constraints">
+          <h2>5. Kendala</h2>
+          <p class="cs-placeholder">[PLACEHOLDER: catatan kendala teknis atau tim selama pengerjaan belum tersedia di data sumber]</p>
+        </section>
+
+        <section class="cs-section" id="cs-outcome">
+          <h2>6. Hasil</h2>
+          <ul>
+            <li>Tersedia endpoint manajemen event, kategori tiket, booking dengan batas waktu otomatis 15 menit, check-in gate anti duplikat, dan alur refund hingga status pencairan (PaidOut).</li>
+            <li>Dilengkapi test suite pada <code>tests/domain</code> dan <code>tests/application</code> menggunakan Pytest.</li>
+          </ul>
+        </section>
+
+        <section class="cs-section" id="cs-lessons">
+          <h2>7. Pelajaran</h2>
+          <p class="cs-placeholder">[PLACEHOLDER: refleksi dan pelajaran utama proyek belum tersedia di data sumber]</p>
+        </section>
+
+        <section class="cs-section" id="cs-diagram">
+          <h2>8. Screenshot / Diagram Arsitektur</h2>
+          <p id="cs-diagram-note">Diagram 4 layer Clean Architecture dan daftar endpoint utama dari repository <code>ItsYad/Event-Ticketing-Booking-System</code>.</p>
+          <div class="cs-arch-grid" id="cs-arch-grid">
+            <div class="cs-layer-card">
+              <span class="archive-meta">Layer 01</span>
+              <h3>Presentation</h3>
+              <p>FastAPI routers &amp; Pydantic schemas</p>
+            </div>
+            <div class="cs-layer-card">
+              <span class="archive-meta">Layer 02</span>
+              <h3>Application</h3>
+              <p>CQRS commands, queries, DTOs, handlers</p>
+            </div>
+            <div class="cs-layer-card">
+              <span class="archive-meta">Layer 03</span>
+              <h3>Domain</h3>
+              <p>Event, Booking, Ticket, Refund, Money, DomainEvent</p>
+            </div>
+            <div class="cs-layer-card">
+              <span class="archive-meta">Layer 04</span>
+              <h3>Infrastructure</h3>
+              <p>PostgreSQL &amp; In-Memory repos, SQLAlchemy, Alembic</p>
+            </div>
+          </div>
+
+          <div class="cs-endpoints">
+            <h3 id="cs-endpoints-title">Endpoint Utama</h3>
+            <ul class="tech-tags">
+              <li>POST /api/v1/events</li>
+              <li>GET /api/v1/events</li>
+              <li>POST /api/v1/bookings</li>
+              <li>POST /api/v1/tickets/check-in</li>
+              <li>GET /api/v1/tickets/customer/{customer_id}</li>
+              <li>POST /api/v1/refunds</li>
+              <li>GET /health</li>
+            </ul>
+          </div>
+        </section>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span id="footer-text">Ziyad Raziq Lahitidra Afey · Surabaya</span>
+      <a href="assets/cv.pdf" target="_blank" rel="noopener noreferrer" class="text-link" data-cv-link id="footer-cv">Unduh CV (PDF)</a>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js" defer></script>
+  <script src="js/i18n.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>

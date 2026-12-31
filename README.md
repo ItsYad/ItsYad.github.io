@@ -1,36 +1,43 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Portofolio Ziyad Raziq (HTML, CSS, JS Murni)
 
-## Getting Started
+Website portofolio bergaya storytelling film pendek yang dibangun dengan HTML, CSS, dan JavaScript murni tanpa framework atau build step.
 
-First, run the development server:
+## Struktur File
+- `index.html`: Struktur semantik seluruh scene (Opening, Ngoding, Memimpin, Di panggung, Pengalaman Lain, Di luar layar, Kontak)
+- `css/style.css`: Palet warna hangat bertahap (`#12151D`, `#1A1E29`, `#F2A65A`), tipografi `Fraunces` & `Manrope`, responsif `360px` sampai desktop
+- `js/main.js`: Toggle menu mobile, buka/tutup detail studi kasus, animasi scroll `IntersectionObserver`, dan indikator scene aktif
+- `assets/`: Menyimpan `foto.jpg`, `cv.pdf`, `favicon.svg`, dan folder `projects/` untuk screenshot proyek (`event-ticketing.png`, `mygamelist.png`, `edusmart.png`)
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+## Cara Menjalankan di Lokal
+Jalankan server statis sederhana dari folder `ziyad-porto-film` melalui PowerShell:
+
+```powershell
+cd "C:\Users\LENOVO\OneDrive\Desktop\Porto\ziyad-porto-film"
+python -m http.server 3010
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Lalu buka `http://localhost:3010` di browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Cara Mengganti Konten
+1. **Foto & CV**: ganti file `assets/foto.jpg` dan `assets/cv.pdf` dengan nama file yang sama.
+2. **Placeholder**: cari kata `[PLACEHOLDER` di `index.html` lalu isi peran proyek, link GitHub, screenshot proyek, Email, dan LinkedIn.
+3. **Pengalaman atau Proyek Baru**: salin blok `<article class="case-card">` atau `<li>` di `index.html` dan sesuaikan isinya.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Perintah Deploy ke GitHub Pages (dengan Backup Web Lama Terlebih Dahulu)
+Jangan jalankan perintah push sebelum Anda siap mengganti repo lama:
 
-## Learn More
+```powershell
+# 1. Backup web lama (ItsYad.github.io) terlebih dahulu
+git clone https://github.com/ItsYad/ItsYad.github.io.git "C:\Users\LENOVO\OneDrive\Desktop\Porto\backup-itsyad-github-io"
 
-To learn more about Next.js, take a look at the following resources:
+# 2. Masuk ke folder baru, inisialisasi git, dan siapkan commit
+cd "C:\Users\LENOVO\OneDrive\Desktop\Porto\ziyad-porto-film"
+git init
+git checkout -b main
+git add -A
+git commit -m "feat: initial short-film portfolio"
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+# 3. Sambungkan ke remote dan push (HANYA jika sudah setuju menimpa repo tujuan)
+# git remote add origin https://github.com/ItsYad/ItsYad.github.io.git
+# git push --force-with-lease origin main
+```
