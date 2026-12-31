@@ -6,6 +6,40 @@ import {
 
 export const majorExperiences: MajorExperience[] = [
   {
+    id: "pt-pelayanan-energi-batam-kp",
+    organization: "PT Pelayanan Energi Batam",
+    position: {
+      id: "Magang Kerja Praktik (KP) — IT Infrastructure & General Affair (GA)",
+      en: "Internship (Kerja Praktik) — IT Infrastructure & General Affair (GA)",
+    },
+    period: {
+      id: "28 Desember 2026 – 26 Maret 2027 · 3 Bulan",
+      en: "28 December 2026 – 26 March 2027 · 3 Months",
+    },
+    statusNote: {
+      id: "Sedang Berlangsung · Kerja Praktik",
+      en: "Ongoing · Practical Internship (KP)",
+    },
+    description: {
+      id: "Menjalankan program Kerja Praktik (KP) selama 3 bulan di PT Pelayanan Energi Batam pada fungsi IT Infrastructure dan General Affair (GA).",
+      en: "Completing a 3-month Kerja Praktik (Practical Internship) at PT Pelayanan Energi Batam supporting IT Infrastructure and General Affair (GA) operations.",
+    },
+    details: {
+      id: [
+        "Mendukung operasional, pemeliharaan, dan kebutuhan infrastruktur teknologi informasi (IT Infrastructure) perusahaan.",
+        "Membantu pelaksanaan tugas operasional dan dukungan umum pada fungsi General Affair (GA).",
+        "Berkolaborasi lintas unit selama periode Kerja Praktik (28 Desember 2026 – 26 Maret 2027).",
+      ],
+      en: [
+        "Supporting company IT infrastructure operations, maintenance, and technical readiness.",
+        "Assisting operational workflows and general support functions within General Affair (GA).",
+        "Collaborating across teams throughout the 3-month internship (28 December 2026 – 26 March 2027).",
+      ],
+    },
+    logoPlaceholder: "[PT PELAYANAN ENERGI BATAM LOGO PLACEHOLDER]",
+    imagePlaceholder: "[PT PELAYANAN ENERGI BATAM INTERNSHIP PLACEHOLDER]",
+  },
+  {
     id: "flexoo-ceo",
     organization: "Flexoo Software House",
     position: {
