@@ -1202,4 +1202,82 @@ export const projectsData: ProjectItem[] = [
     },
     screenshotPlaceholder: "[PROJECT VISUAL PLACEHOLDER — Smart Mirror]",
   },
+  {
+    id: "booking-lapangan-api",
+    number: "19",
+    title: {
+      id: "Booking Lapangan API",
+      en: "Booking Lapangan API",
+    },
+    category: "backend-engineering",
+    categoryLabel: {
+      id: "Rekayasa Backend",
+      en: "Backend Engineering",
+    },
+    projectType: {
+      id: "REST API & Database Backend",
+      en: "REST API & Database Backend",
+    },
+    context: {
+      id: "Backend Engineering · GitHub",
+      en: "Backend Engineering · GitHub",
+    },
+    technologies: ["Go", "net/http", "PostgreSQL 16", "pgx/v5", "Docker Compose", "REST API"],
+    concept: {
+      id: "API backend berbasis Go (net/http) dan PostgreSQL untuk melihat daftar lapangan olahraga dan melakukan pemesanan slot waktu dengan pencegahan bentrok jadwal (double-booking).",
+      en: "A Go (net/http) and PostgreSQL backend API for listing sports courts and booking time slots with strict double-booking conflict prevention.",
+    },
+    technicalHighlight: {
+      id: "Arsitektur berlapis (handler, service, repository), constraint unik PostgreSQL uq_lapangan_slot (409 Conflict), dan skrip uji otomatis.",
+      en: "Layered architecture (handler, service, repository), PostgreSQL unique constraint uq_lapangan_slot (409 Conflict), and automated test script.",
+    },
+    role: {
+      id: "Backend Developer (Individu)",
+      en: "Backend Developer (Individual)",
+    },
+    rolePlaceholder: {
+      id: "[ROLE PLACEHOLDER — Peran spesifik menunggu konfirmasi]",
+      en: "[ROLE PLACEHOLDER — Specific role pending confirmation]",
+    },
+    ownershipNote: {
+      id: "Terhubung ke repository GitHub ItsYad/remidi-BE-5053241042-Booking-Lapangan.",
+      en: "Connected to GitHub repository ItsYad/remidi-BE-5053241042-Booking-Lapangan.",
+    },
+    features: {
+      id: [
+        "Daftar Lapangan (GET /courts): menampilkan daftar lapangan tersedia beserta data awal (Futsal A, Badminton 1, Basket Outdoor).",
+        "Pemesanan Slot (POST /bookings): validasi input (court_id, tanggal YYYY-MM-DD, jam_mulai 0–23, nama_pemesan) dengan respons 201 Created, 404 Not Found, dan 409 Conflict jika slot sudah terpesan.",
+        "Detail Pemesanan (GET /bookings/{id}): mengambil detail reservasi berdasarkan ID.",
+        "Containerized PostgreSQL & Uji Otomatis: dilengkapi docker-compose.yml, db/init.sql, serta skrip PowerShell uji untuk verifikasi end-to-end.",
+      ],
+      en: [
+        "Court Listing (GET /courts): lists available sports courts seeded via db/init.sql (Futsal A, Badminton 1, Basket Outdoor).",
+        "Slot Booking (POST /bookings): validates input (court_id, YYYY-MM-DD date, hour 0–23, customer name) returning 201 Created, 404 Not Found, or 409 Conflict on duplicate slots.",
+        "Booking Detail (GET /bookings/{id}): retrieves reservation details by ID.",
+        "Containerized PostgreSQL & Automated Testing: includes docker-compose.yml, db/init.sql, and PowerShell test script uji for end-to-end verification.",
+      ],
+    },
+    architectureNotes: {
+      id: "Terstruktur dalam `cmd/api/main.go` (entrypoint & dependency wiring), `internal/handler/booking.go` (HTTP routing & JSON responses), `internal/service/booking.go` (validasi & aturan bisnis), `internal/repository/booking.go` (query `pgx/v5`), serta `db/init.sql` (tabel `courts` & `bookings` dengan constraint `uq_lapangan_slot`).",
+      en: "Structured into `cmd/api/main.go` (entrypoint & dependency wiring), `internal/handler/booking.go` (HTTP routing & JSON responses), `internal/service/booking.go` (validation & business logic), `internal/repository/booking.go` (`pgx/v5` queries), and `db/init.sql` (`courts` & `bookings` tables with `uq_lapangan_slot` unique constraint).",
+    },
+    endpointsOrModules: [
+      "GET /courts",
+      "POST /bookings",
+      "GET /bookings/{id}",
+      "db/init.sql (courts, bookings)",
+    ],
+    githubRepoName: "remidi-BE-5053241042-Booking-Lapangan",
+    repoUrl: "https://github.com/ItsYad/remidi-BE-5053241042-Booking-Lapangan",
+    repoPlaceholder: {
+      id: "[REPOSITORY LINK PLACEHOLDER]",
+      en: "[REPOSITORY LINK PLACEHOLDER]",
+    },
+    demoPlaceholder: {
+      id: "Backend API (Jalankan lokal via Go + Docker PostgreSQL di port 8080)",
+      en: "Backend API (Local Go + Docker PostgreSQL on port 8080)",
+    },
+    screenshotPlaceholder: "[ARCHITECTURE SPEC — Booking Lapangan API (Go & PostgreSQL)]",
+    featured: true,
+  },
 ];
