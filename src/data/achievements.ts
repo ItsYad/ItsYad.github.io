@@ -674,4 +674,62 @@ export const certificatesData: CertificateItem[] = [
     imagePath: "/images/achievements/toyota-tdic-2026.png",
     pdfPath: "/certificates/toyota-tdic-2026.pdf",
   },
+  {
+    id: "dicoding-kiro-2026",
+    number: "21",
+    title: {
+      id: "Spec-Driven Development dengan Kiro",
+      en: "Spec-Driven Development with Kiro",
+    },
+    category: "training",
+    categoryLabel: {
+      id: "Bootcamp & Kompetensi",
+      en: "Bootcamp & Competency",
+    },
+    issuer: "Dicoding Indonesia · AWS",
+    role: {
+      id: "Sertifikat Kompetensi Kelulusan (10 Jam)",
+      en: "Certificate of Competency (10 Hours)",
+    },
+    date: {
+      id: "30 Desember 2026",
+      en: "30 December 2026",
+    },
+    credentialNumber: "EYX4OQLJJXDL",
+    summary: {
+      id: "Sertifikat kompetensi kelulusan kelas Spec-Driven Development dengan Kiro (kolaborasi Dicoding & AWS), mencakup perancangan spesifikasi aplikasi, alur pengembangan AI-assisted dengan Kiro, dan penjagaan kualitas kode.",
+      en: "Certificate of competency for completing Spec-Driven Development with Kiro (Dicoding & AWS collaboration), covering structured application specifications, AI-assisted development workflows with Kiro, and code quality practices.",
+    },
+    imagePath: "/images/achievements/dicoding-kiro-2026.png",
+    pdfPath: "/certificates/dicoding-kiro-2026.pdf",
+  },
+  {
+    id: "dicoding-aws-cloud-genai-2026",
+    number: "22",
+    title: {
+      id: "Belajar Dasar Cloud dan Gen AI di AWS",
+      en: "Cloud and Generative AI Fundamentals on AWS",
+    },
+    category: "training",
+    categoryLabel: {
+      id: "Bootcamp & Kompetensi",
+      en: "Bootcamp & Competency",
+    },
+    issuer: "Dicoding Indonesia · AWS",
+    role: {
+      id: "Sertifikat Kompetensi Kelulusan (13 Jam)",
+      en: "Certificate of Competency (13 Hours)",
+    },
+    date: {
+      id: "30 Desember 2026",
+      en: "30 December 2026",
+    },
+    credentialNumber: "RVZKM037EXD5",
+    summary: {
+      id: "Sertifikat kompetensi kelulusan kelas Belajar Dasar Cloud dan Gen AI di AWS (kolaborasi Dicoding & AWS), mencakup komputasi cloud AWS, jaringan, penyimpanan, keamanan IAM, arsitektur Well-Architected, dan dukungan Generative AI.",
+      en: "Certificate of competency for completing Cloud and Gen AI Fundamentals on AWS (Dicoding & AWS collaboration), covering AWS compute, networking, storage, IAM security, Well-Architected Framework, and Generative AI services.",
+    },
+    imagePath: "/images/achievements/dicoding-aws-cloud-genai-2026.png",
+    pdfPath: "/certificates/dicoding-aws-cloud-genai-2026.pdf",
+  },
 ];
