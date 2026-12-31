@@ -11,6 +11,8 @@ export const profileData = {
   linktreeUrl: "https://linktr.ee/ZiyadRaziq",
   githubUrl: "https://github.com/ItsYad",
   githubHandle: "ItsYad",
+  linkedinUrl: "https://www.linkedin.com/in/ziyad-raziq-lahitidra-afey-98a27b194/",
+  linkedinHandle: "ziyad-raziq-lahitidra-afey-98a27b194",
   linkedinPlaceholder: {
     id: "[URL LINKEDIN — Menunggu tautan resmi]",
     en: "[LINKEDIN URL PLACEHOLDER — Pending official URL]",

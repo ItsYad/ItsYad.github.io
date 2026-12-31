@@ -152,16 +152,15 @@ export function Contact() {
                     <ExternalLink className="h-4 w-4 shrink-0" aria-hidden="true" />
                   </a>
 
-                  <button
-                    type="button"
-                    disabled
-                    aria-disabled="true"
-                    title={t.contact.pendingUrlNote}
-                    className="flex w-full items-center justify-between border-2 border-[var(--border)] bg-[var(--bg)] px-4 py-3 text-left font-mono text-xs font-bold text-[var(--text-secondary)] opacity-75 cursor-not-allowed"
+                  <a
+                    href={profileData.linkedinUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="flex items-center justify-between border-2 border-[var(--border)] bg-[var(--bg)] px-4 py-3 font-mono text-xs font-bold uppercase tracking-wider text-[var(--text-primary)] brutal-shadow-sm brutal-interactive hover:bg-[var(--accent)] hover:text-[#101010]"
                   >
-                    <span>LinkedIn · {profileData.linkedinPlaceholder[language]}</span>
-                    <Lock className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
-                  </button>
+                    <span>LinkedIn — {profileData.displayName}</span>
+                    <ExternalLink className="h-4 w-4 shrink-0" aria-hidden="true" />
+                  </a>
                 </div>
               </div>
             </div>
